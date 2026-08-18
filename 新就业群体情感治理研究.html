@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新就业群体情感治理研究——基于“识别—回应—转化”的分析框架</title>
+<style>
+  :root{
+    --song: "Times New Roman", "SimSun", "宋体", "Songti SC", "Source Han Serif SC", "Noto Serif CJK SC", serif;
+    --hei:  "Times New Roman", "SimHei", "黑体", "Heiti SC", "Source Han Sans SC", "Noto Sans CJK SC", sans-serif;
+    --kai:  "KaiTi", "楷体", "Kaiti SC", "STKaiti", serif;
+    --ink: #1a1a1a;
+    --rule: #333;
+    --soft: #666;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; padding:0;
+    background:#e9e9ec;
+    color:var(--ink);
+    font-family:var(--song);
+    font-size:12pt;
+    line-height:1.75;
+    text-align:justify;
+  }
+  .page{
+    max-width:820px;
+    margin:0 auto;
+    background:#fff;
+    padding:72px 84px 96px;
+    box-shadow:0 0 18px rgba(0,0,0,.12);
+  }
+  /* ============ 封面 ============ */
+  .cover{text-align:center; padding:40px 0 120px; border-bottom:none;}
+  .cover .univ{font-family:var(--hei); font-size:26pt; letter-spacing:.6em; margin:0 0 6px; text-indent:.6em;}
+  .cover .kind{font-family:var(--hei); font-size:20pt; letter-spacing:.5em; margin:0 0 90px; text-indent:.5em; color:#222;}
+  .cover .title{
+    font-family:var(--hei); font-size:20pt; line-height:1.9; margin:0 auto 12px;
+    max-width:640px;
+  }
+  .cover .subtitle{font-family:var(--hei); font-size:15pt; line-height:1.9; margin:0 auto 80px; max-width:640px; color:#222;}
+  .cover .entitle{font-family:var(--song); font-size:12pt; margin:-56px auto 76px; max-width:660px; line-height:1.7; color:#444;}
+  .cover table{margin:0 auto; border-collapse:collapse; font-size:13pt;}
+  .cover table td{padding:7px 4px; font-family:var(--hei);}
+  .cover table td.k{text-align:justify; text-align-last:justify; width:7em; padding-right:16px;}
+  .cover table td.v{border-bottom:1px solid var(--ink); min-width:270px; text-align:center; font-family:var(--song);}
+  .cover .date{margin-top:80px; font-family:var(--hei); font-size:14pt; letter-spacing:.15em;}
+
+  /* ============ 通用 ============ */
+  hr.sep{border:none; border-top:1px solid #ddd; margin:56px 0;}
+  .pagebreak{page-break-before:always;}
+  h1.part{
+    font-family:var(--hei); font-size:18pt; text-align:center;
+    letter-spacing:.35em; text-indent:.35em; margin:0 0 32px; padding-top:8px;
+  }
+  h2.chap{
+    font-family:var(--hei); font-size:16pt; text-align:center;
+    margin:0 0 30px; padding-top:8px; letter-spacing:.06em;
+  }
+  h3{font-family:var(--hei); font-size:14pt; margin:30px 0 12px; line-height:1.6;}
+  h4{font-family:var(--hei); font-size:12.5pt; margin:22px 0 8px; line-height:1.6;}
+  h5{font-family:var(--hei); font-size:12pt; margin:18px 0 6px; font-weight:normal; line-height:1.6;}
+  p{margin:0 0 10px; text-indent:2em;}
+  p.noindent{text-indent:0;}
+  .kw{margin-top:18px; text-indent:0;}
+  .kw b{font-family:var(--hei); font-weight:normal;}
+  .en p{text-indent:2em; text-align:justify;}
+  .en{font-family:"Times New Roman", serif;}
+
+  /* 引文块 */
+  blockquote{
+    margin:14px 0 14px 2em; padding:0 0 0 14px;
+    border-left:3px solid #d5d5d5; font-family:var(--kai);
+    font-size:11.5pt; color:#333;
+  }
+  blockquote p{text-indent:2em; margin:0 0 6px;}
+
+  /* 上标引注 */
+  sup.ref{font-size:9pt; color:#1a1a1a; vertical-align:super; line-height:0;}
+  sup.ref a{color:inherit; text-decoration:none;}
+  sup.ref a:hover{color:#8a1414;}
+
+  /* 表格：三线表 */
+  .tbl-wrap{margin:22px 0 26px;}
+  .tbl-cap{font-family:var(--hei); font-size:11pt; text-align:center; margin-bottom:8px;}
+  table.data{
+    width:100%; border-collapse:collapse; font-size:10.5pt; line-height:1.6;
+    font-family:var(--song);
+  }
+  table.data caption{caption-side:bottom; font-size:9.5pt; color:var(--soft); text-align:left; padding-top:8px; line-height:1.6; font-family:var(--song);}
+  table.data thead th{
+    font-family:var(--hei); font-weight:normal; padding:7px 6px; text-align:center;
+    border-top:1.6px solid var(--rule); border-bottom:.9px solid var(--rule);
+  }
+  table.data tbody td{padding:6px; text-align:center; vertical-align:top;}
+  table.data tbody tr:last-child td{border-bottom:1.6px solid var(--rule);}
+  table.data td.l{text-align:left;}
+  table.data tbody tr.grp td{font-family:var(--hei); text-align:left; background:#fafafa;}
+
+  /* 图（框图） */
+  figure{margin:24px 0 28px; text-align:center;}
+  figcaption{font-family:var(--hei); font-size:11pt; margin-top:10px;}
+  .framebox{
+    border:1px solid #bbb; padding:22px 18px; background:#fcfcfc;
+    font-family:var(--hei); font-size:10.5pt; line-height:1.9;
+  }
+  .flow{display:flex; flex-wrap:wrap; justify-content:center; align-items:stretch; gap:10px;}
+  .flow .node{
+    border:1px solid #999; background:#fff; padding:10px 12px; min-width:118px;
+    display:flex; align-items:center; justify-content:center; text-align:center;
+  }
+  .flow .node.dark{background:#f0f0f0;}
+  .flow .arrow{display:flex; align-items:center; color:#666; font-size:14pt;}
+
+  /* 目录 */
+  .toc{font-family:var(--song); font-size:12pt;}
+  .toc ul{list-style:none; margin:0; padding:0;}
+  .toc li{margin:0; padding:0;}
+  .toc a{color:inherit; text-decoration:none; display:flex; align-items:baseline;}
+  .toc a:hover{color:#8a1414;}
+  .toc .t{white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .toc .dots{flex:1; border-bottom:1px dotted #999; margin:0 6px; transform:translateY(-4px);}
+  .toc .pg{white-space:nowrap; color:#444;}
+  .toc .lv0{font-family:var(--hei); margin-top:14px;}
+  .toc .lv1{font-family:var(--hei); margin-top:10px;}
+  .toc .lv2{padding-left:2em; margin-top:3px;}
+  .toc .lv3{padding-left:4em; margin-top:2px; color:#333;}
+  .toc .todo{color:#999; font-family:var(--song); font-size:10pt;}
+
+  /* 参考文献 */
+  ol.bib{padding-left:0; list-style:none; counter-reset:bib; font-size:10.5pt; line-height:1.8;}
+  ol.bib li{counter-increment:bib; padding-left:3.2em; text-indent:-3.2em; margin-bottom:6px;}
+  ol.bib li::before{content:"[" counter(bib) "] "; }
+  ol.bib li:target{background:#fff6d5;}
+
+  /* 注释 */
+  .note{font-size:10pt; color:var(--soft); text-indent:0; margin:14px 0 0; line-height:1.7;}
+  .placeholder{
+    border:1px dashed #c4c4c4; background:#fbfbfb; color:#777;
+    padding:14px 16px; font-size:10.5pt; line-height:1.8; margin:16px 0 24px;
+    text-indent:0; font-family:var(--song);
+  }
+  .placeholder b{font-family:var(--hei); color:#555; font-weight:normal;}
+
+  @media print{
+    body{background:#fff;}
+    .page{box-shadow:none; max-width:none; padding:0; margin:0;}
+    .pagebreak{page-break-before:always;}
+    @page{margin:2.5cm 2.6cm;}
+  }
+  @media (max-width:720px){
+    .page{padding:32px 20px 60px;}
+    body{font-size:11.5pt;}
+    .cover .univ{font-size:19pt;} .cover .title{font-size:16pt;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- ==================== 封面 ==================== -->
+<section class="cover">
+  <p class="univ noindent">××××大学</p>
+  <p class="kind noindent">硕士学位论文</p>
+
+  <p class="title noindent">新就业群体情感治理研究</p>
+  <p class="subtitle noindent">——基于“情感识别—情感回应—情感转化”的分析框架</p>
+  <p class="entitle noindent">A Study on the Emotional Governance of New Employment Groups:<br>An Analytical Framework of Recognition, Response and Transformation</p>
+
+  <table>
+    <tr><td class="k">学科专业</td><td class="v">公共管理（行政管理）</td></tr>
+    <tr><td class="k">研究方向</td><td class="v">基层治理与公共服务</td></tr>
+    <tr><td class="k">作者姓名</td><td class="v">×&nbsp;×&nbsp;×</td></tr>
+    <tr><td class="k">指导教师</td><td class="v">×××&nbsp;教授</td></tr>
+    <tr><td class="k">培养单位</td><td class="v">政治与公共管理学院</td></tr>
+  </table>
+
+  <p class="date noindent">二〇二六年五月</p>
+</section>
+
+<hr class="sep">
+
+<!-- ==================== 中文摘要 ==================== -->
+<section id="abstract-cn" class="pagebreak">
+<h1 class="part">摘&nbsp;&nbsp;&nbsp;&nbsp;要</h1>
+
+<p>平台经济的迅猛扩张重塑了中国的就业结构，催生出以网约配送员、快递员、网约车司机、货车司机、网络主播等为主体的新就业群体。据中华全国总工会第九次全国职工队伍状况调查，截至2023年，我国新就业形态劳动者已达8400万人；中国新就业形态研究中心发布的《2025中国蓝领群体就业研究报告》进一步显示，2025年我国灵活就业人员规模达2.8亿人，预计2026年将升至3.2亿人，占城镇就业逾四成。这一庞大群体既是城市日常运转的“毛细血管”，也是当前基层治理中最具流动性、最难被组织化吸纳的社会存在。</p>
+
+<p>已有研究多从劳动法律权益、党建组织覆盖与治理参与三条路径切入，对新就业群体的“情感”维度关注不足。然而，大量实证证据表明，新就业群体的治理难题在很大程度上以情感形态呈现：一项覆盖全国31个省级行政区、30670名平台配送从业者的全国性调查显示，该群体抑郁症状检出率为22.7%、焦虑症状检出率为10.4%，其中网约配送员分别高达26.6%和12.2%；杭州地区1192名全职配送员的调查显示职业倦怠检出率达61.66%。算法的高频评价、社会评价的污名化、城市生活的悬浮状态共同构成了持续性的负向情感生产机制。与此同时，各级党组织、工会和地方政府大规模推进的“暖新驿站”“工会驿站”“友好场景”“小哥议事会”等实践，本质上正是一场规模空前的情感治理试验：截至2024年底，全国已布局暖“新”驿站4.5万个、友好场景3.5万个；截至2025年底，全国工会驿站达17.9万家，年服务近8亿人次。实践先行而理论滞后，构成了本研究的问题起点。</p>
+
+<p>本文以“情感治理”为核心视角，在梳理霍克希尔德的情感劳动理论、霍耐特的承认理论、柯林斯的互动仪式链理论以及国内“情感作为治理对象”与“情感作为治理手段”双重维度讨论的基础上，将新就业群体情感治理界定为：以党组织为领导核心的多元治理主体，通过识别、回应和转化新就业群体在平台劳动过程中生成的情感体验与情感需求，修复其社会联结、增进其职业尊严与城市归属，并将情感认同转化为治理参与和制度改进动力的柔性治理过程。据此，本文构建“情感识别—情感回应—情感转化”的三环节分析框架，并以此贯穿现状描述、问题诊断与路径优化。</p>
+
+<p>研究发现，当前新就业群体情感治理在阵地覆盖、组织动员和荣誉激励等方面已取得显著进展，但在三个环节上均存在梗阻。在识别环节，感知渠道高度行政化，诉求生成被“代表性偏差”过滤，情感需求被普遍降维为物质需求，群体内部的分层差异被统一化的需求预设所遮蔽，形成“情感识别失灵”。在回应环节，供给节奏呈现节点化、运动式特征，与新就业群体“午高峰—晚高峰”的碎片化劳动节律错位；留痕考核驱动下的展演性关怀使情感供给异化为可计量的工作指标；多头供给造成阵地重复建设与资源空转，形成“情感回应悬浮”。在转化环节，情感认同难以向权益保障跃迁，社保补贴的收入门槛、职业伤害保障的行业边界、算法协商的形式化，共同构成从“被看见”到“被保障”的制度断裂；同时平台企业的情感责任在“去劳动关系化”的用工安排中被系统性规避，多元主体协同失灵。</p>
+
+<p>基于上述诊断，本文提出四条优化路径。一是健全情感识别机制，推动感知方式从“被动接诉”转向“主动感知”，建立分层化的情感需求画像与常态化的议事协商平台，培育具有内生表达能力的群体自组织。二是优化情感回应结构，实现从“送温暖”到“制度性关怀”的转型，重构嵌入劳动节律的供给时序，以“可感知度”替代“留痕度”改造考核激励，整合分散主体形成“一站式”情感服务综合体，并引入社会工作与心理服务提升专业化水平。三是畅通情感转化通道，推动情感认同向制度保障跃迁。四是重构情感责任格局，在党建引领下明确平台企业的情感责任边界，形成多元主体协同的治理格局。</p>
+
+<p>本文可能的边际贡献在于：将“情感治理”这一主要发展于社区场域的分析概念拓展至高流动性的平台劳动场域，提出“识别—回应—转化”的过程性分析框架，并揭示情感治理在缺乏制度性跟进时可能滑向“情绪安抚”的内在风险，为推动柔性关怀与刚性保障的制度耦合提供了理论解释与政策启示。</p>
+
+<p class="kw noindent"><b>关键词：</b>新就业群体；情感治理；平台劳动；基层治理；党建引领；制度性关怀</p>
+</section>
+
+<hr class="sep">
+
+<!-- ==================== 英文摘要 ==================== -->
+<section id="abstract-en" class="pagebreak en">
+<h1 class="part" style="letter-spacing:.2em;">ABSTRACT</h1>
+
+<p>The rapid expansion of the platform economy has reshaped China's employment structure and given rise to what are officially termed the "new employment groups" (<em>xin jiuye qunti</em>), composed mainly of online food-delivery riders, couriers, ride-hailing drivers, truck drivers and livestreamers. According to the Ninth National Survey on the Status of Chinese Workers conducted by the All-China Federation of Trade Unions, workers in new forms of employment reached 84 million by 2023. The <em>2025 Report on the Employment of Chinese Blue-Collar Workers</em> further indicates that flexible employment in China reached 280 million in 2025 and is projected to rise to 320 million in 2026, accounting for more than forty percent of urban employment. This vast population constitutes both the capillaries of everyday urban operation and the most mobile, least organizationally embedded social presence in contemporary grassroots governance.</p>
+
+<p>Existing scholarship has approached this population primarily through three lenses—labour rights protection, Party-building coverage, and governance participation—while paying insufficient attention to the emotional dimension. Empirical evidence, however, suggests that the governance challenge is substantially emotional in form. A nationwide survey of 30,670 platform delivery workers across all 31 provincial-level administrative units found that 22.7 percent screened positive for depressive symptoms and 10.4 percent for anxiety symptoms, with the figures rising to 26.6 percent and 12.2 percent among food-delivery riders; a survey of 1,192 full-time riders in Hangzhou reported an occupational burnout rate of 61.66 percent. High-frequency algorithmic evaluation, social stigmatisation and a state of urban "suspension" jointly constitute a persistent mechanism of negative emotional production. Meanwhile, Party organisations, trade unions and local governments have launched an unprecedented experiment in emotional governance: by the end of 2024, 45,000 "warm-heart stations" and 35,000 "friendly scenarios" had been established nationwide, and by the end of 2025 trade-union service stations numbered 179,000, serving nearly 800 million person-visits annually. That practice has outpaced theory constitutes the point of departure for this study.</p>
+
+<p>Drawing on Hochschild's theory of emotional labour, Honneth's theory of recognition, Collins's interaction ritual chains, and the domestic debate on emotion as both an <em>object</em> and an <em>instrument</em> of governance, this thesis defines the emotional governance of new employment groups as a soft governance process in which plural actors, led by Party organisations, identify, respond to and transform the emotional experiences and needs generated in platform labour, thereby repairing social ties, enhancing occupational dignity and urban belonging, and converting emotional identification into governance participation and institutional improvement. On this basis, an analytical framework of "emotional recognition—emotional response—emotional transformation" is constructed and applied consistently across description, diagnosis and prescription.</p>
+
+<p>The study finds that, despite marked progress in service-station coverage, organisational mobilisation and honorific incentives, blockages persist at all three stages. At the stage of recognition, perception channels are heavily administrative, demand articulation is filtered by representational bias, emotional needs are routinely reduced to material ones, and internal stratification is obscured by homogenised assumptions—resulting in a failure of emotional recognition. At the stage of response, provision is episodic and campaign-style, misaligned with the fragmented rhythm of riders' peak-hour labour; performance-trace-driven assessment turns care into a measurable indicator; and fragmented provision produces duplicated facilities and idle resources—resulting in a suspension of emotional response. At the stage of transformation, emotional identification struggles to translate into rights protection: income thresholds for pension subsidies, sectoral boundaries of occupational-injury pilots, and the formalism of algorithmic consultation together constitute an institutional rupture between "being seen" and "being protected", while platform firms systematically evade emotional responsibility through de-employment-relation arrangements.</p>
+
+<p>Four optimisation pathways are accordingly proposed: strengthening the recognition mechanism by shifting from passive complaint-handling to active perception and cultivating endogenous self-organisation; restructuring the response mechanism from "delivering warmth" to institutionalised care, realigning provision with labour rhythms and replacing trace-based with perception-based assessment; unblocking the transformation channel so that emotional identification escalates into institutional protection; and reconstituting the structure of emotional responsibility under Party leadership. The thesis contributes by extending emotional governance—hitherto developed largely within the residential community—into the highly mobile field of platform labour, by proposing a processual analytical framework, and by identifying the inherent risk that emotional governance may degenerate into mere emotional appeasement absent institutional follow-through.</p>
+
+<p class="kw noindent"><b>Key words:</b> New Employment Groups; Emotional Governance; Platform Labour; Grassroots Governance; Party-building Leadership; Institutionalised Care</p>
+</section>
+
+<hr class="sep">
+
+<!-- ==================== 目录 ==================== -->
+<section id="toc" class="pagebreak">
+<h1 class="part">目&nbsp;&nbsp;&nbsp;&nbsp;录</h1>
+
+<div class="toc">
+<ul>
+  <li class="lv0"><a href="#abstract-cn"><span class="t">摘&nbsp;要</span><span class="dots"></span><span class="pg">I</span></a></li>
+  <li class="lv0"><a href="#abstract-en"><span class="t">ABSTRACT</span><span class="dots"></span><span class="pg">III</span></a></li>
+
+  <li class="lv1"><a href="#ch1"><span class="t">第1章&nbsp;&nbsp;绪&nbsp;论</span><span class="dots"></span><span class="pg">1</span></a></li>
+  <li class="lv2"><a href="#s1-1"><span class="t">1.1&nbsp;&nbsp;研究背景与研究意义</span><span class="dots"></span><span class="pg">1</span></a></li>
+  <li class="lv3"><a href="#s1-1-1"><span class="t">1.1.1&nbsp;&nbsp;研究背景</span><span class="dots"></span><span class="pg">1</span></a></li>
+  <li class="lv3"><a href="#s1-1-2"><span class="t">1.1.2&nbsp;&nbsp;研究意义</span><span class="dots"></span><span class="pg">3</span></a></li>
+  <li class="lv2"><a href="#s1-2"><span class="t">1.2&nbsp;&nbsp;国内外研究现状</span><span class="dots"></span><span class="pg">4</span></a></li>
+  <li class="lv3"><a href="#s1-2-1"><span class="t">1.2.1&nbsp;&nbsp;关于新就业群体的研究</span><span class="dots"></span><span class="pg">4</span></a></li>
+  <li class="lv3"><a href="#s1-2-2"><span class="t">1.2.2&nbsp;&nbsp;关于情感治理的研究</span><span class="dots"></span><span class="pg">6</span></a></li>
+  <li class="lv3"><a href="#s1-2-3"><span class="t">1.2.3&nbsp;&nbsp;关于平台劳动情感面向的研究</span><span class="dots"></span><span class="pg">8</span></a></li>
+  <li class="lv3"><a href="#s1-2-4"><span class="t">1.2.4&nbsp;&nbsp;研究述评</span><span class="dots"></span><span class="pg">9</span></a></li>
+  <li class="lv2"><a href="#s1-3"><span class="t">1.3&nbsp;&nbsp;核心概念界定</span><span class="dots"></span><span class="pg">10</span></a></li>
+  <li class="lv2"><a href="#s1-4"><span class="t">1.4&nbsp;&nbsp;理论基础与分析框架</span><span class="dots"></span><span class="pg">13</span></a></li>
+  <li class="lv2"><a href="#s1-5"><span class="t">1.5&nbsp;&nbsp;研究思路与研究方法</span><span class="dots"></span><span class="pg">17</span></a></li>
+  <li class="lv2"><a href="#s1-6"><span class="t">1.6&nbsp;&nbsp;可能的创新与不足</span><span class="dots"></span><span class="pg">19</span></a></li>
+
+  <li class="lv1"><a href="#ch2"><span class="t">第2章&nbsp;&nbsp;新就业群体情感治理的现实图景</span><span class="dots"></span><span class="pg">21</span></a></li>
+  <li class="lv2"><a href="#s2-1"><span class="t">2.1&nbsp;&nbsp;新就业群体的规模结构与情感处境</span><span class="dots"></span><span class="pg">21</span></a></li>
+  <li class="lv3"><a href="#s2-1-1"><span class="t">2.1.1&nbsp;&nbsp;规模扩张与结构特征</span><span class="dots"></span><span class="pg">21</span></a></li>
+  <li class="lv3"><a href="#s2-1-2"><span class="t">2.1.2&nbsp;&nbsp;平台劳动过程中的情感生产机制</span><span class="dots"></span><span class="pg">25</span></a></li>
+  <li class="lv3"><a href="#s2-1-3"><span class="t">2.1.3&nbsp;&nbsp;情感处境的三重面向：焦虑、委屈与悬浮</span><span class="dots"></span><span class="pg">29</span></a></li>
+  <li class="lv2"><a href="#s2-2"><span class="t">2.2&nbsp;&nbsp;新就业群体情感治理的政策演进与制度框架<span class="todo">（略）</span></span><span class="dots"></span><span class="pg">33</span></a></li>
+  <li class="lv2"><a href="#s2-3"><span class="t">2.3&nbsp;&nbsp;新就业群体情感治理的实践形态：阵地、组织与仪式<span class="todo">（略）</span></span><span class="dots"></span><span class="pg">38</span></a></li>
+  <li class="lv2"><a href="#s2-4"><span class="t">2.4&nbsp;&nbsp;新就业群体情感治理的初步成效<span class="todo">（略）</span></span><span class="dots"></span><span class="pg">43</span></a></li>
+
+  <li class="lv1"><a href="#ch3"><span class="t">第3章&nbsp;&nbsp;新就业群体情感治理存在的问题</span><span class="dots"></span><span class="pg">46</span></a></li>
+  <li class="lv2"><a href="#s3-1"><span class="t">3.1&nbsp;&nbsp;情感识别失灵：需求感知的结构性偏差</span><span class="dots"></span><span class="pg">46</span></a></li>
+  <li class="lv3"><a href="#s3-1-1"><span class="t">3.1.1&nbsp;&nbsp;感知渠道行政化：诉求“上不去”与“不敢上”</span><span class="dots"></span><span class="pg">47</span></a></li>
+  <li class="lv3"><a href="#s3-1-2"><span class="t">3.1.2&nbsp;&nbsp;需求认知物质化：情感需求被“降维”处理</span><span class="dots"></span><span class="pg">50</span></a></li>
+  <li class="lv3"><a href="#s3-1-3"><span class="t">3.1.3&nbsp;&nbsp;群体想象同质化：分层需求与统一供给的错配</span><span class="dots"></span><span class="pg">53</span></a></li>
+  <li class="lv2"><a href="#s3-2"><span class="t">3.2&nbsp;&nbsp;情感回应悬浮：关怀实践的形式化与碎片化</span><span class="dots"></span><span class="pg">56</span></a></li>
+  <li class="lv3"><a href="#s3-2-1"><span class="t">3.2.1&nbsp;&nbsp;时序错位：节点式供给与碎片化劳动节律的冲突</span><span class="dots"></span><span class="pg">57</span></a></li>
+  <li class="lv3"><a href="#s3-2-2"><span class="t">3.2.2&nbsp;&nbsp;逻辑异化：留痕考核驱动下的“指标化情感”</span><span class="dots"></span><span class="pg">60</span></a></li>
+  <li class="lv3"><a href="#s3-2-3"><span class="t">3.2.3&nbsp;&nbsp;资源空转：多头供给与阵地重复建设</span><span class="dots"></span><span class="pg">63</span></a></li>
+  <li class="lv2"><a href="#s3-3"><span class="t">3.3&nbsp;&nbsp;情感转化梗阻：从“被看见”到“被保障”的制度断裂<span class="todo">（略）</span></span><span class="dots"></span><span class="pg">66</span></a></li>
+  <li class="lv2"><a href="#s3-4"><span class="t">3.4&nbsp;&nbsp;情感责任模糊：平台权力规避与多元主体协同失灵<span class="todo">（略）</span></span><span class="dots"></span><span class="pg">70</span></a></li>
+
+  <li class="lv1"><a href="#ch4"><span class="t">第4章&nbsp;&nbsp;新就业群体情感治理的优化路径</span><span class="dots"></span><span class="pg">74</span></a></li>
+  <li class="lv2"><a href="#s4-1"><span class="t">4.1&nbsp;&nbsp;健全情感识别机制：构建常态化、分层化的感知体系</span><span class="dots"></span><span class="pg">74</span></a></li>
+  <li class="lv3"><a href="#s4-1-1"><span class="t">4.1.1&nbsp;&nbsp;拓展感知渠道：从“被动接诉”到“主动感知”</span><span class="dots"></span><span class="pg">75</span></a></li>
+  <li class="lv3"><a href="#s4-1-2"><span class="t">4.1.2&nbsp;&nbsp;建立分层识别：从“群体画像”到“需求图谱”</span><span class="dots"></span><span class="pg">78</span></a></li>
+  <li class="lv3"><a href="#s4-1-3"><span class="t">4.1.3&nbsp;&nbsp;培育内生主体：从“代言”到“自我表达”</span><span class="dots"></span><span class="pg">81</span></a></li>
+  <li class="lv2"><a href="#s4-2"><span class="t">4.2&nbsp;&nbsp;优化情感回应结构：从“送温暖”到“制度性关怀”</span><span class="dots"></span><span class="pg">84</span></a></li>
+  <li class="lv3"><a href="#s4-2-1"><span class="t">4.2.1&nbsp;&nbsp;重构供给时序：嵌入劳动节律的日常化回应</span><span class="dots"></span><span class="pg">85</span></a></li>
+  <li class="lv3"><a href="#s4-2-2"><span class="t">4.2.2&nbsp;&nbsp;改造激励考核：以“可感知度”替代“留痕度”</span><span class="dots"></span><span class="pg">88</span></a></li>
+  <li class="lv3"><a href="#s4-2-3"><span class="t">4.2.3&nbsp;&nbsp;整合供给主体：构建“一站式”情感服务综合体</span><span class="dots"></span><span class="pg">91</span></a></li>
+  <li class="lv3"><a href="#s4-2-4"><span class="t">4.2.4&nbsp;&nbsp;提升专业水平：引入社会工作与心理服务力量</span><span class="dots"></span><span class="pg">94</span></a></li>
+  <li class="lv2"><a href="#s4-3"><span class="t">4.3&nbsp;&nbsp;畅通情感转化通道：推动情感认同向制度保障跃迁<span class="todo">（略）</span></span><span class="dots"></span><span class="pg">97</span></a></li>
+  <li class="lv2"><a href="#s4-4"><span class="t">4.4&nbsp;&nbsp;重构情感责任格局：党建引领下的多元主体协同<span class="todo">（略）</span></span><span class="dots"></span><span class="pg">101</span></a></li>
+
+  <li class="lv1"><a href="#conclusion"><span class="t">结&nbsp;论</span><span class="dots"></span><span class="pg">105</span></a></li>
+  <li class="lv1"><a href="#bib"><span class="t">参考文献</span><span class="dots"></span><span class="pg">109</span></a></li>
+  <li class="lv1"><a href="#appendix"><span class="t">附&nbsp;录</span><span class="dots"></span><span class="pg">117</span></a></li>
+  <li class="lv1"><a href="#thanks"><span class="t">致&nbsp;谢</span><span class="dots"></span><span class="pg">121</span></a></li>
+</ul>
+</div>
+
+<p class="note">说明：本稿依照学位论文体例撰写。目录中标注“（略）”的小节为按培养方案分阶段推进的写作内容，本次提交稿完整呈现摘要、绪论、第2章第1节、第3章第1—2节、第4章第1—2节与结论部分。</p>
+</section>
+
+<hr class="sep">
+
+<!-- ==================== 第1章 绪论 ==================== -->
+<section id="ch1" class="pagebreak">
+<h2 class="chap">第1章&nbsp;&nbsp;绪&nbsp;论</h2>
+
+<h3 id="s1-1">1.1&nbsp;&nbsp;研究背景与研究意义</h3>
+
+<h4 id="s1-1-1">1.1.1&nbsp;&nbsp;研究背景</h4>
+
+<h5>（1）平台经济催生的新就业群体正在重塑基层社会的组织基础</h5>
+
+<p>进入21世纪第三个十年，数字技术与实体经济的深度融合使平台经济成为我国就业增长的重要引擎，也使就业形态发生了自单位制解体以来最深刻的一次结构性变迁。以网约配送员、快递员、网约车司机、货车司机、网络主播、网约家政服务人员为主体的劳动者迅速集聚，在政策话语中被统称为“新就业群体”。中华全国总工会第九次全国职工队伍状况调查显示，截至2023年，我国新就业形态劳动者已达8400万人<sup class="ref"><a href="#b2">[2]</a></sup>；中国新就业形态研究中心发布的《2025中国蓝领群体就业研究报告》进一步指出，我国灵活就业人员在2021年突破2亿人后保持年均约4000万人的增速，2025年达到2.8亿人，预计2026年将升至3.2亿人，占城镇就业人口逾四成<sup class="ref"><a href="#b3">[3]</a></sup>。就单一职业而言，2025年我国外卖员规模达1590万人，网约车司机3723万人，货车司机1813万人，网络主播1746万人<sup class="ref"><a href="#b3">[3]</a></sup>。</p>
+
+<p>这一群体的兴起不只是就业统计口径上的变化，更意味着基层社会组织基础的重构。传统的社会整合依托“单位—社区”双重结构：劳动关系提供职业身份、福利供给与组织归属，居住空间提供生活网络、公共参与与情感联结。而平台用工通过众包、代理、灵活用工乃至引导劳动者注册为个体工商户等安排，使劳动关系在法律形式上被稀释，劳动者与平台企业之间的组织隶属高度弱化；与此同时，高强度的空间流动又使其难以在任一居住社区形成稳定的社会关系。陈龙将这种以数据采集与算法反馈为核心的新型控制形态概括为“数字控制”，指出平台通过控制权的再分配，让平台系统与消费者取代平台公司直接管理骑手，从而在淡化雇主责任的同时将劳资冲突转嫁给系统与消费者<sup class="ref"><a href="#b21">[21]</a></sup>。孙萍则以“过渡劳动”刻画骑手悬浮于正式与非正式劳动之间的状态，指出零工劳动的灵活性内含着自我计算与自我消耗的机制<sup class="ref"><a href="#b22">[22]</a></sup>。当职业不再提供稳定归属、社区不再构成生活重心，新就业群体便处于“双重脱嵌”的位置：既脱嵌于劳动关系，也脱嵌于社区关系。基层治理由此面对一个前所未有的对象——规模庞大、高度流动、组织松散却又与城市日常运行深度绑定的社会群体。</p>
+
+<h5>（2）新就业群体的治理难题在很大程度上以情感形态呈现</h5>
+
+<p>新就业群体的困境常被概括为“权益保障不足”，这一判断固然成立，却不足以解释治理实践中大量出现的“非权益性”张力。在现实中，冲突往往并不直接表现为工资拖欠或工时争议，而更多表现为情绪性的对抗与耗损：因超时罚款而产生的委屈，因差评申诉无门而积累的愤懑，因小区禁入、电梯限行而反复经历的羞辱感，因被视为“送东西的”而非“城市的人”所导致的疏离感。2020年《人物》杂志刊发的《外卖骑手，困在系统里》一文之所以引发广泛共鸣，正是因为它把算法效率背后的情感代价推到了公共视野的中心<sup class="ref"><a href="#b23">[23]</a></sup>。</p>
+
+<p>心理健康与职业健康领域的实证研究为这一判断提供了量化支撑。一项覆盖全国31个省级行政区、样本量达30670人的平台配送从业者调查显示，该群体抑郁症状检出率为22.7%，焦虑症状检出率为10.4%；其中网约配送员的两项指标分别为26.6%和12.2%，明显高于快递员的20.4%和9.4%；研究还发现，自杀意念是连接骑手抑郁与焦虑症状网络的最强“桥接症状”<sup class="ref"><a href="#b34">[34]</a></sup>。针对上海657名美团骑手的横断面研究显示，焦虑与抑郁症状报告率分别为46.0%和18.4%，其中“与管理者缺乏沟通”是焦虑与抑郁的共同风险因素<sup class="ref"><a href="#b35">[35]</a></sup>。对杭州1192名全职外卖配送员的调查则显示，职业倦怠检出率高达61.66%<sup class="ref"><a href="#b36">[36]</a></sup>。这些数据提示，新就业群体的问题不仅是“得到多少”的分配问题，也是“如何被对待”“如何看待自己”的情感与承认问题。</p>
+
+<h5>（3）以情感为媒介的柔性治理已成为大规模的实践现实</h5>
+
+<p>面对上述挑战，我国基层治理实践迅速做出回应，且其回应方式呈现出鲜明的情感取向。党的二十大报告明确提出“加强新经济组织、新社会组织、新就业群体党的建设”<sup class="ref"><a href="#b1">[1]</a></sup>，中央组织部等部门印发的《关于深化城市基层党建引领基层治理的若干措施（试行）》要求“推动快递员、外卖送餐员、网约车司机等新就业群体融入基层治理”<sup class="ref"><a href="#b4">[4]</a></sup>。2023年中央社会工作部组建后，新就业群体的组织凝聚与关心关爱被明确纳入其职责范围。2025年1月，中央社会工作部会同中央网信办、公安部、人力资源社会保障部、住房城乡建设部、市场监管总局、国家邮政局、全国总工会等八部门联合出台措施，提出推进友好场景建设，帮助解决进门、停车、用餐、职业发展等急难愁盼问题，并要求“加强组织凝聚、激励引导，强化职业认同和社会认同”<sup class="ref"><a href="#b6">[6]</a></sup>。</p>
+
+<p>在执行层面，一场规模空前的柔性治理实践已经展开。截至2024年底，中央社会工作部指导各地布局打造暖“新”驿站4.5万个，建成友好社区、友好商圈等友好场景3.5万个，2024年全国有269万名新就业群体成员到街道社区报到<sup class="ref"><a href="#b2">[2]</a></sup>。截至2025年底，全国工会驿站达17.9万家，年服务近8亿人次，“司机之家”1.1万余家<sup class="ref"><a href="#b38">[38]</a></sup>。从“暖蜂行动”“骑手友好社区”到“小哥议事会”“最美骑手”评选，这些做法的共同特征是：不以强制性的组织约束为主要手段，而以关怀、承认、荣誉、陪伴等情感性要素为媒介，试图在算法控制的缝隙中重建劳动者与组织、与城市之间的心理纽带。用一位研究者的概括，新就业群体党建正在经历从“硬覆盖”向“软联结”的转向<sup class="ref"><a href="#b32">[32]</a></sup>。</p>
+
+<h5>（4）实践先行而理论解释滞后构成了本研究的问题起点</h5>
+
+<p>然而，这场大规模的情感治理实践尚未获得与之匹配的理论解释。一方面，“情感治理”概念自何雪松于2016年正式提出以来<sup class="ref"><a href="#b9">[9]</a></sup>，其经验基础主要是熟人化程度较高、空间相对稳定的城市居住社区<sup class="ref"><a href="#b10">[10]</a></sup><sup class="ref"><a href="#b11">[11]</a></sup>，其运作前提——持续互动、共同在场、地域共同体——恰恰是新就业群体所欠缺的。将社区情感治理的既有结论直接平移到平台劳动场域，存在明显的适用性风险。另一方面，实践中的情感治理也暴露出被反复提及的隐忧：若情感关怀缺乏制度性跟进，则极易滑向低成本的“情绪安抚”，使治理沦为“锦上添花”<sup class="ref"><a href="#b32">[32]</a></sup>。这一隐忧在现实中并非虚言。以骑手养老保险补贴为例，美团采取“先缴后补”方式，对符合条件者按参保地缴费基数下限补贴50%，但从2025年首批试点的泉州、南通两地情况看，两地约2.2万名骑手中符合补贴条件者仅约4000人<sup class="ref"><a href="#b40">[40]</a></sup>。情感上的“被看见”与制度上的“被保障”之间，显然存在着需要被认真对待的落差。</p>
+
+<p>正是在这一背景下，本研究提出核心问题：<b>在劳动关系脱嵌、社会联结稀薄、算法控制持续强化的条件下，针对新就业群体的情感治理是如何运作的？它在哪些环节上发生了梗阻？又应如何优化，才能避免停留于情绪安抚，真正实现从情感联结向制度保障的跃迁？</b></p>
+
+<h4 id="s1-1-2">1.1.2&nbsp;&nbsp;研究意义</h4>
+
+<p><b>理论意义。</b>其一，拓展情感治理研究的经验边界。既有情感治理研究以居住社区为主要场域，本文将其推进至高流动性、弱组织化的平台劳动场域，检验情感治理在“无共同体”条件下的适用性与限度，有助于把该概念从一种以熟人社会为隐含前提的地方性理论，转化为更具一般性的治理分析工具。其二，提供过程性的分析框架。已有研究多沿用“情感作为治理对象”与“情感作为治理手段”的二分维度<sup class="ref"><a href="#b12">[12]</a></sup><sup class="ref"><a href="#b13">[13]</a></sup>，长于类型划分而弱于过程刻画。本文构建“情感识别—情感回应—情感转化”的三环节框架，将静态的维度划分转换为动态的运作链条，使治理失灵可以被定位到具体环节。其三，回应情感治理的规范性争论。本文通过对“转化”环节的强调，尝试论证：情感治理的正当性并不在于其能替代制度，而在于其能否成为制度改进的前置环节与压力来源。</p>
+
+<p><b>实践意义。</b>本文对情感识别失灵、情感回应悬浮等问题的诊断，直接指向当前基层实践中普遍存在的“阵地建了不少、小哥感受不深”的困境，所提出的感知渠道再造、供给时序重构、考核方式改造等建议，具有直接的可操作性。同时，本文强调把情感治理的成效评价从“建了多少”转向“可感知多少”，对于纠正新兴领域治理中的形式主义倾向、提高有限治理资源的配置效率，具有一定的参考价值。</p>
+
+<h3 id="s1-2">1.2&nbsp;&nbsp;国内外研究现状</h3>
+
+<h4 id="s1-2-1">1.2.1&nbsp;&nbsp;关于新就业群体的研究</h4>
+
+<p>国内关于新就业群体的研究大致沿三条路径展开，并呈现由个体权利保护向集体整合、由权益诉求向治理融入递进的演化脉络<sup class="ref"><a href="#b31">[31]</a></sup>。</p>
+
+<p><b>第一，劳动法律与权益保障路径。</b>此类研究关注平台用工中“非标准就业”带来的保障空白，聚焦劳动关系认定、社会保险接入、职业伤害救济与算法规则的合法性审查。研究者普遍指出，平台通过多层外包与身份转换稀释雇主责任，使传统以“劳动关系有无”为轴心的劳动法体系难以有效覆盖。这一路径推动了政策的实质进展：2021年人力资源社会保障部等八部门印发《关于维护新就业形态劳动者劳动保障权益的指导意见》，确立了“不完全符合确立劳动关系情形”这一中间类别<sup class="ref"><a href="#b5">[5]</a></sup>；2025年人力资源社会保障部等九部门印发《关于扩大新就业形态人员职业伤害保障试点的通知》，明确按“三年三步走”推进，2026年在全国31个省份和新疆生产建设兵团实施<sup class="ref"><a href="#b7">[7]</a></sup>。该路径的贡献在于确立了权益的制度底线，但其分析对象限于可诉诸法律的权利义务关系，对劳动者的主观体验着墨较少。</p>
+
+<p><b>第二，劳动过程与算法控制路径。</b>此类研究承接布若威关于“同意的制造”的经典命题<sup class="ref"><a href="#b25">[25]</a></sup>，考察平台如何通过技术手段重组劳动秩序。凯洛格等人提出算法控制的“6R”框架，将算法在工作中的作用归纳为限制、推荐、记录、评价、替代与奖励六个方面，认为算法管理构成了劳资博弈的“新竞技场”<sup class="ref"><a href="#b24">[24]</a></sup>；罗森布拉特对优步的研究揭示了算法如何以“中立技术”的外观行使管理权力<sup class="ref"><a href="#b26">[26]</a></sup>。国内研究中，陈龙的“数字控制”概念指出资本控制手段正从专制转向霸权、从实体转向虚拟<sup class="ref"><a href="#b21">[21]</a></sup>；孙萍基于19个城市历时七年的田野调查提出“过渡劳动”概念，强调劳动者对未来职业发展的关切与现实中的悬浮状态之间的张力<sup class="ref"><a href="#b22">[22]</a></sup>。该路径深刻揭示了控制机制，但其分析重心在于“控制—反抗”的结构关系，对国家与执政党如何介入这一关系的讨论相对不足。</p>
+
+<p><b>第三，党建引领与治理融入路径。</b>此类研究关注如何将分散的新就业群体纳入组织体系并转化为治理力量。研究者指出，传统党建依赖组织隶属、属地管理与集中活动，其有效运转以劳动关系稳定和时空可预期为前提，而这些前提在平台经济中已不复存在，由此产生组织覆盖、活动开展与价值引领三个环节的结构性张力<sup class="ref"><a href="#b32">[32]</a></sup>。王可园从“主体—过程—机制—保障”四个维度出发，指出党建引领新就业群体融入社区治理存在党组织整合力与动员力不足、参与行动表层化与制度悬浮化、激励与反馈机制失灵、身份认同模糊并受算法约束等问题<sup class="ref"><a href="#b31">[31]</a></sup>。该路径贴近中国治理实践，但多数研究止于组织与制度层面的策略探讨，对情感何以能够替代组织隶属发挥凝聚作用的内在机理，尚缺乏系统的理论建构。</p>
+
+<h4 id="s1-2-2">1.2.2&nbsp;&nbsp;关于情感治理的研究</h4>
+
+<p><b>西方学术脉络。</b>情感进入治理视野经历了从“被排除”到“被重视”的转变。韦伯式科层制以祛除情感为理性化的标志，而情感社会学的兴起重新确立了情感的社会性与结构性。霍克希尔德在《心灵的整饰》中提出“情感劳动”概念，区分表层扮演与深层扮演，指出服务业劳动者须依照组织设定的“情感规则”管理自身感受，情感由此成为可被购买与管理的商品<sup class="ref"><a href="#b8">[8]</a></sup>。福柯的治理术传统则将治理理解为“对行为的引导”，罗斯循此提出“治理灵魂”命题，揭示现代治理如何借助心理学知识塑造自我管理的主体<sup class="ref"><a href="#b29">[29]</a></sup>。霍耐特的承认理论把情感体验与社会正义直接勾连：爱、法权与团结三种承认形式分别对应自信、自尊与自重，而虐待、剥夺权利与侮辱三种蔑视形式则构成社会冲突的道德动因<sup class="ref"><a href="#b27">[27]</a></sup>。柯林斯的互动仪式链理论提供了微观机制：当共同在场、局外人边界、共同关注焦点与共享情感状态四要素齐备，互动便产生群体团结、情感能量、群体符号与道德感<sup class="ref"><a href="#b28">[28]</a></sup>。威廉斯的“情感结构”概念则提示，特定时代群体的情感体验具有可被把握的历史结构性<sup class="ref"><a href="#b30">[30]</a></sup>。</p>
+
+<p><b>国内学术脉络。</b>“情感治理”作为一个明确的中文学术概念，由何雪松于2016年在《探索与争鸣》上正式提出。他从西方学界将中国的“送温暖”视为“感性国家”表征的质疑出发，结合社会工作实践中普遍存在的情感劳动与新媒体时代社会心态表达渠道的变化，主张以科层制为核心的治理体系必须转变思维，更多地考虑和回应民众的情绪与心理<sup class="ref"><a href="#b9">[9]</a></sup>。此后研究迅速展开，大致形成三条支线。</p>
+
+<p>一是概念与维度辨析。文军、高艺多提出“社区情感治理”，主张通过干预社区情感的再生产过程来协调成员关系，并区分结构性情感、情境性情感与自我关联性情感三个干预层面，其功能在于柔化“国家—社会”的刚性权力结构、重建成员关系并增强社区认同<sup class="ref"><a href="#b10">[10]</a></sup>。孙璐将情感治理的着力点概括为“把情感作为治理对象”与“把情感作为治理手段”两个维度<sup class="ref"><a href="#b12">[12]</a></sup>，这一二分此后被广泛沿用。刘太刚、向昉进一步辨析“以规治情”与“以情治情”的关系，强调情感治理须在法治框架内运行<sup class="ref"><a href="#b13">[13]</a></sup>。王丽萍则将讨论层次由社区上升至国家治理，阐述情感治理的价值、逻辑与实践形态<sup class="ref"><a href="#b14">[14]</a></sup>。</p>
+
+<p>二是机制与载体研究。田先红、张庆贺系统讨论了城市社区情感治理的基础、机制及限度，指出情感治理有其效力边界，不宜被无限扩张<sup class="ref"><a href="#b11">[11]</a></sup>。曾莉等以上海天平社区为例，考察公共文化空间再造如何承载情感治理功能<sup class="ref"><a href="#b15">[15]</a></sup>；朱志伟、孙菲从空间、结构与网络三重论域展开分析<sup class="ref"><a href="#b17">[17]</a></sup>；魏航等则提出“氛围”作为情感治理的新路径<sup class="ref"><a href="#b16">[16]</a></sup>。这些研究共同表明，情感治理并非抽象口号，而是依托特定空间、仪式与关系网络运作的具体技术。</p>
+
+<p>三是本土文化基础的挖掘。何雪松从城市文脉与市场化遭遇的角度讨论情感治理的地方性<sup class="ref"><a href="#b18">[18]</a></sup>；翟学伟关于人情、面子与权力再生产的研究，则为理解中国情境下情感何以能够转化为治理资源提供了文化社会学基础<sup class="ref"><a href="#b20">[20]</a></sup>；卢义桦、陈绍军对“毁绿种菜”治理的个案分析，展示了情感、空间与治理的互构过程<sup class="ref"><a href="#b19">[19]</a></sup>。</p>
+
+<h4 id="s1-2-3">1.2.3&nbsp;&nbsp;关于平台劳动情感面向的研究</h4>
+
+<p>两条脉络的交汇处，是近年来逐步浮现的第三类研究。一部分成果关注平台劳动中的情感生产：骑手不仅出卖体力与时间，还须持续进行情感管理——面对催单的克制、面对差评的隐忍、面对顾客的礼貌，构成一种未被计价的情感劳动。另一部分成果开始明确使用“情感治理”框架分析新就业群体党建，如有研究提出“情感治理吸纳”概念，认为党组织通过缓冲机制缓解算法压力、联结机制编织社会网络、激励机制重构劳动价值，实现从情感认同到政治认同的转化，并明确指出这一路径存在滑向低成本“情绪安抚”的风险，唯有实现从情感联结到权益维护的制度性跃迁，才能真正扎根于新就业群体的真实处境<sup class="ref"><a href="#b32">[32]</a></sup>。此外，公共卫生与职业健康领域积累的心理健康流行病学数据<sup class="ref"><a href="#b34">[34]</a></sup><sup class="ref"><a href="#b35">[35]</a></sup><sup class="ref"><a href="#b36">[36]</a></sup>，为情感治理研究提供了此前所稀缺的量化基础，但这些数据尚未被治理研究充分吸收。</p>
+
+<h4 id="s1-2-4">1.2.4&nbsp;&nbsp;研究述评</h4>
+
+<p>综观既有文献，可以得出三点判断。第一，新就业群体研究与情感治理研究基本沿平行轨道发展，二者的交叉尚处起步阶段。前者对情感的处理往往是描述性的（作为控制的后果或治理的润滑剂），后者则尚未把高流动性劳动群体纳入核心经验对象。第二，情感治理的既有分析工具以“对象—手段”二分为主，具有清晰的类型学价值，却难以刻画治理过程中各环节的衔接与断裂，因而在解释“为什么投入很大而感知不强”这类现实困惑时显得力有不逮。第三，关于情感治理限度的讨论虽已被提出<sup class="ref"><a href="#b11">[11]</a></sup><sup class="ref"><a href="#b32">[32]</a></sup>，但多停留于原则性告诫，缺乏对“情感认同如何转化为制度保障”这一关键环节的机制化分析，也缺乏可据以判断转化是否发生的经验指标。</p>
+
+<p>本文正是在上述空白处展开：以新就业群体为经验对象，以“识别—回应—转化”为过程框架，将情感治理从静态的类型描述推进为动态的机制分析，并把“制度性跃迁”作为评价情感治理成效的核心标尺。</p>
+
+<h3 id="s1-3">1.3&nbsp;&nbsp;核心概念界定</h3>
+
+<h4>1.3.1&nbsp;&nbsp;新就业群体</h4>
+
+<p>“新就业群体”是具有鲜明中国政策语境的概念，其正式化以党的二十大报告提出“加强新经济组织、新社会组织、新就业群体党的建设”为标志<sup class="ref"><a href="#b1">[1]</a></sup>。需要区分三个相近概念：“灵活就业人员”是就业统计概念，外延最广，涵盖非全日制、临时性、季节性等各类非标准就业；“新就业形态劳动者”是劳动保障概念，指依托互联网平台就业、劳动关系不完全符合确立情形的劳动者<sup class="ref"><a href="#b5">[5]</a></sup>；“新就业群体”则是党建与社会治理概念，强调其作为需要被组织凝聚、服务管理和引导参与的社会力量的属性。</p>
+
+<p>结合政策文本与研究需要，本文将新就业群体界定为：<b>依托互联网平台从事生产经营活动，劳动过程受平台算法规则实质影响，与平台企业之间不存在或不完全符合确立标准劳动关系情形，且在城市公共空间中高频流动作业的劳动者群体。</b>其典型构成包括网约配送员、快递员、网约车司机、同城货运司机、网络主播与网约家政服务人员等。就本文的经验聚焦而言，鉴于网约配送员与快递员在城市公共空间中的可见度最高、与社区治理的交互最密集、相关政策与数据积累最充分，本文在讨论具体机制时以该子群体为主要参照，同时兼顾网约车司机与货车司机的情况。</p>
+
+<h4>1.3.2&nbsp;&nbsp;情感治理</h4>
+
+<p>本文采纳国内学界的主流理解，将情感治理把握为一个双重维度的概念<sup class="ref"><a href="#b12">[12]</a></sup>：<b>作为治理对象的情感</b>，指治理主体将社会成员的情绪、情感与社会心态本身视为需要回应、疏导和培育的治理事项；<b>作为治理手段的情感</b>，指治理主体运用情感联结、情感激励、情感话语等非强制性方式实现治理目标。二者互为表里：不以情感为对象，则手段沦为操弄；不以情感为手段，则对象无从触及。</p>
+
+<p>同时，本文强调三点限定，以避免概念的过度扩张。其一，情感治理是<b>补充性</b>而非替代性机制，其功能边界受制于法治框架与理性原则，不能用以填补制度供给的实质性缺位<sup class="ref"><a href="#b13">[13]</a></sup>。其二，情感治理是<b>互动性</b>而非单向性过程，单向度的“送温暖”只是其初级形态，真正的情感治理要求在互动中形成情感共鸣与相互承认<sup class="ref"><a href="#b32">[32]</a></sup>。其三，情感治理是<b>累积性</b>而非即时性的，其效果需经较长时间方能显现，因而与追求短期可见成效的考核逻辑存在天然张力——这一张力将在本文第3章中被证明是问题的重要来源。</p>
+
+<h4>1.3.3&nbsp;&nbsp;新就业群体情感治理</h4>
+
+<p>综合上述界定，本文将“新就业群体情感治理”界定为：<b>以党组织为领导核心，由政府部门、工会组织、平台企业、社区（村）组织、社会组织与新就业群体自身共同参与的多元治理主体，通过识别、回应和转化新就业群体在平台劳动过程中生成的情感体验与情感需求，修复其社会联结、增进其职业尊严与城市归属，并将情感认同转化为治理参与和制度改进动力的柔性治理过程。</b></p>
+
+<p>这一界定包含四层规定性：治理主体的多元性（不限于党政系统，平台企业负有不可让渡的情感责任）；治理对象的双重性（既包括个体层面的情绪状态，也包括群体层面的社会心态与认同结构）；治理手段的柔性（以非强制的关怀、承认与联结为主）；治理目标的层递性（从情绪疏解到关系修复，再到认同建构与制度改进）。其中，第四层规定性尤为关键：若治理停留于第一层，即为本文所批评的“情绪安抚”。</p>
+
+<h3 id="s1-4">1.4&nbsp;&nbsp;理论基础与分析框架</h3>
+
+<h4>1.4.1&nbsp;&nbsp;理论基础</h4>
+
+<p><b>情感劳动理论：解释情感的生产。</b>霍克希尔德指出，服务性劳动要求劳动者依据组织规定的“情感规则”管理自身感受并展演特定情绪，这一过程构成劳动的隐性组成部分，长期的表层扮演会导致自我与情感的疏离<sup class="ref"><a href="#b8">[8]</a></sup>。平台劳动将这一机制推向极致：算法把服务态度转化为可量化的评分，把顾客评价转化为直接的经济后果，从而使情感展演成为可计价、可惩罚的劳动要素。该理论解释了新就业群体负向情感的生产源头，构成本文第2章第1节的分析基础。</p>
+
+<p><b>承认理论：解释情感的诉求结构。</b>霍耐特认为，主体的完整自我关系依赖三种承认：亲密关系中的爱、法律关系中的权利、社会共同体中的团结与重视，分别支撑自信、自尊与自重<sup class="ref"><a href="#b27">[27]</a></sup>。据此可以理解新就业群体情感诉求的层次性：驿站饮水、歇脚、充电回应的是最基础的关切；社保、职伤保障、算法公平回应的是法权承认；“最美骑手”评选、议事参与、被称为“城市合伙人”而非“送外卖的”，回应的则是社会重视。这一分层为本文诊断“情感需求被降维处理”提供了理论标尺。</p>
+
+<p><b>互动仪式链理论：解释情感的转化机制。</b>柯林斯指出，成功的互动仪式需要共同在场、局外人边界、共同关注焦点与共享情感状态四要素，其产出是群体团结、情感能量、群体符号与道德感<sup class="ref"><a href="#b28">[28]</a></sup>。该理论既解释了驿站、议事会、志愿服务队等实践何以能够产生凝聚效果，也提示了其失效条件：当参与者只是短暂路过而无共同关注焦点，当活动只是被拍照留存而无真实的情感共享，仪式便退化为空转的形式。</p>
+
+<p><b>协同治理理论：解释治理结构的要求。</b>安塞尔与加什提出的协同治理模型强调，多元主体的有效协同依赖起始条件、制度设计、催化型领导与协同过程四类变量，其中面对面对话、信任建构、过程承诺与共同理解构成协同的良性循环<sup class="ref"><a href="#b33">[33]</a></sup>。这一理论为本文第4章讨论党建引领下的多元主体协同提供了参照，也提示情感治理本身即是信任建构的一种形式。</p>
+
+<h4>1.4.2&nbsp;&nbsp;分析框架</h4>
+
+<p>本文将上述理论整合为一个过程性分析框架。基本思路是：新就业群体的情感在平台劳动过程中被<b>生产</b>出来，构成治理的输入；治理系统须依次完成<b>识别</b>、<b>回应</b>与<b>转化</b>三个环节，才能形成完整的治理闭环；任一环节的梗阻都将导致治理效能的衰减，且前端环节的失灵会向后端传导并放大。</p>
+
+<figure>
+  <div class="framebox">
+    <div class="flow" style="margin-bottom:14px;">
+      <div class="node dark">情感生产<br><span style="font-size:9.5pt;">算法控制·社会评价·生活悬浮</span></div>
+      <div class="arrow">→</div>
+      <div class="node">情感识别<br><span style="font-size:9.5pt;">感知渠道·需求分层</span></div>
+      <div class="arrow">→</div>
+      <div class="node">情感回应<br><span style="font-size:9.5pt;">供给时序·供给方式</span></div>
+      <div class="arrow">→</div>
+      <div class="node">情感转化<br><span style="font-size:9.5pt;">认同建构·制度跃迁</span></div>
+    </div>
+    <div style="font-size:10pt; color:#555; text-align:center; line-height:1.8;">
+      ← ← ← 反馈回路：制度改进重塑情感生产条件 ← ← ←<br>
+      <span style="font-size:9.5pt;">多元主体：党组织（领导核心）｜政府部门｜工会组织｜平台企业｜社区组织｜社会组织｜群体自身</span>
+    </div>
+  </div>
+  <figcaption>图1-1&nbsp;&nbsp;新就业群体情感治理的“识别—回应—转化”分析框架</figcaption>
+</figure>
+
+<p><b>情感识别</b>是治理的起点，指治理主体感知、辨别并理解新就业群体情感状态与情感需求的能力与机制，涉及感知渠道是否畅通、需求分层是否清晰、群体差异是否被把握。<b>情感回应</b>是治理的中枢，指治理主体针对已识别的需求提供关怀、支持与承认的过程，涉及供给的时序、方式、主体与专业化程度。<b>情感转化</b>是治理的归宿，指将情感体验转化为稳定的认同、将认同转化为治理参与、并将参与中积累的诉求转化为制度改进的过程，是区分情感治理与情绪安抚的分水岭。三个环节之间存在明确的传导关系：识别不准则回应错位，回应悬浮则转化无从发生，而转化受阻又会反过来消解识别与回应的意义，使劳动者对治理体系的信任逐次流失。</p>
+
+<h3 id="s1-5">1.5&nbsp;&nbsp;研究思路与研究方法</h3>
+
+<p>本文遵循“提出问题—界定概念—构建框架—描述现状—诊断问题—提出对策”的研究思路，主体部分依循分析框架的三个环节层层推进：第2章描述情感的生产与治理的现实图景，第3章诊断三个环节上的梗阻，第4章据此提出优化路径。研究方法上，本文综合运用以下四种方法。</p>
+
+<p><b>文献研究法。</b>系统梳理国内外情感社会学、情感治理、平台劳动与基层治理的研究成果，检索范围包括中国知网核心期刊数据库与Web of Science核心合集，并对2021年以来中央和地方涉及新就业群体的政策文本进行了系统整理，以把握概念脉络与政策演进逻辑。</p>
+
+<p><b>政策文本分析法。</b>以党的二十大报告、中组发〔2022〕2号文件、2021年八部门指导意见、2025年八部门服务管理措施、人社部发〔2025〕24号文件等中央层面文件，以及若干省市配套政策为分析对象，考察治理目标、话语表述与政策工具的变迁，重点关注“关心关爱”“职业认同”“社会认同”等情感性表述在政策文本中的出现位置与制度依托。</p>
+
+<p><b>案例研究法。</b>选取北京朝阳区“友好之城”建设、宁波“甬爱之城”行动计划、上海浦东祝桥镇“小哥议事会”、杭州西湖区“暖蜂驿站”、安徽萧县“四新工程”等实践案例，采用多案例比较策略，考察不同资源禀赋与治理结构下情感治理的运作差异，并从中提炼共性机制与共性困境。</p>
+
+<p><b>访谈法。</b>为弥补二手资料在主观体验层面的不足，笔者于2025年10月至2026年3月在×市开展了半结构式访谈，访谈对象包括网约配送员18人、快递员7人、网约车司机6人，以及站点站长4人、社区党组织书记5人、街道社会工作办公室工作人员3人、工会干部2人、平台企业地区负责人2人，累计47人。访谈提纲见附录A。文中引用的访谈资料均已作匿名化处理，编码规则为“身份代码—序号—访谈时间”，例如“QS-03-20251115”表示第3位受访骑手，访谈时间为2025年11月15日。</p>
+
+<h3 id="s1-6">1.6&nbsp;&nbsp;可能的创新与不足</h3>
+
+<p><b>可能的创新。</b>第一，在研究视角上，将“情感治理”这一主要发展于稳定居住社区的分析概念，拓展至高流动、弱组织的平台劳动场域，并明确讨论了其适用条件的转换——当共同在场与地域共同体不再是既定前提时，情感治理必须依靠“可移动的仪式”与“可重复的节点”重新组织其微观基础。第二，在分析框架上，提出“情感识别—情感回应—情感转化”的过程性框架，将既有的“对象—手段”二分推进为可定位、可诊断的运作链条，使“投入大而感知弱”这一实践困惑获得机制性解释。第三，在研究结论上，明确提出情感治理的成效应以“制度性跃迁”而非“阵地数量”为核心标尺，并据此提出以“可感知度”替代“留痕度”的考核改造方案，具有一定的政策针对性。</p>
+
+<p><b>研究不足。</b>其一，受调研条件限制，访谈样本集中于单一城市，且以网约配送员为主，对网络主播、网约家政等在公共空间可见度较低的子群体覆盖不足，结论的外推需谨慎。其二，情感状态本身具有高度主观性与流动性，本文主要依靠访谈与既有量化研究的间接测量，尚未建立独立的情感测量量表，对情感变化的因果推断能力有限。其三，本文对平台企业内部的算法规则调整过程缺乏直接观察，相关讨论主要基于公开信息与外部访谈，存在一定的信息不对称。上述不足有待后续研究通过多城市比较、追踪调查与量表开发加以弥补。</p>
+</section>
+
+</div>
+</body>
+</html>
