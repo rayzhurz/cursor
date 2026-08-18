@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一只五毛钱的竹知了——华为批量投诉风波中的法理、传播与治理落差｜深度特稿评论</title>
+<meta name="description" content="2026年7月底至8月，华为终端与鸿蒙智行法务对“竹知了”玩梗视频批量投诉，触发全网级舆论反噬。本文按财新深度特稿体例，梳理可核验事实链，分层拆解法理、传播、治理与组织成因，并给出分析框架。">
+<style>
+  :root{
+    --ink:#1a1a1a;
+    --ink-2:#3d3d3d;
+    --ink-3:#6b6b6b;
+    --rule:#dcd7cf;
+    --rule-2:#ebe7e1;
+    --paper:#fbfaf7;
+    --paper-2:#f3f0ea;
+    --red:#8f1d21;
+    --red-2:#b8383c;
+    --blue:#2b4a6f;
+    --max:820px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Source Han Serif SC","Noto Serif CJK SC","Songti SC",STSong,"SimSun",Georgia,serif;
+    font-size:17.5px;
+    line-height:1.95;
+    letter-spacing:.01em;
+  }
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+
+  /* ── 报头 ── */
+  .masthead{border-bottom:2px solid var(--ink);background:var(--paper)}
+  .masthead .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:10px;flex-wrap:wrap}
+  .logo{font-size:22px;font-weight:700;letter-spacing:.22em;color:var(--red)}
+  .logo span{display:inline-block;border-left:3px solid var(--red);padding-left:10px}
+  .masthead .col{font-size:12.5px;color:var(--ink-3);letter-spacing:.16em}
+  .disclaimer-bar{background:#f6efe6;border-bottom:1px solid var(--rule);font-size:12.5px;color:#7a5a2e;line-height:1.7}
+  .disclaimer-bar .wrap{padding:8px 22px}
+
+  /* ── 标题区 ── */
+  header.article{padding:38px 0 6px}
+  .kicker{font-size:13px;letter-spacing:.3em;color:var(--red);margin-bottom:18px;font-weight:700}
+  .kicker em{font-style:normal;color:var(--ink-3);font-weight:400;letter-spacing:.16em}
+  h1{
+    font-size:clamp(30px,6.2vw,46px);
+    line-height:1.32;
+    margin:0 0 14px;
+    letter-spacing:.01em;
+    font-weight:700;
+  }
+  .subtitle{font-size:clamp(17px,2.6vw,20px);color:var(--ink-2);line-height:1.7;margin:0 0 22px;font-weight:400}
+  .byline{
+    font-size:13.5px;color:var(--ink-3);letter-spacing:.06em;
+    border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+    padding:10px 0;display:flex;gap:18px;flex-wrap:wrap
+  }
+  .byline b{font-weight:700;color:var(--ink-2)}
+
+  /* ── 提要框 ── */
+  .lede{background:var(--paper-2);border-left:4px solid var(--red);padding:20px 22px;margin:28px 0}
+  .lede h2{font-size:13px;letter-spacing:.28em;color:var(--red);margin:0 0 10px;font-weight:700}
+  .lede p{margin:0 0 12px}
+  .lede p:last-child{margin-bottom:0}
+  .corefacts{border:1px solid var(--rule);padding:20px 22px;margin:0 0 34px;background:#fff}
+  .corefacts h2{font-size:13px;letter-spacing:.28em;color:var(--ink-3);margin:0 0 10px;font-weight:700}
+  .corefacts ol{margin:0;padding-left:1.4em}
+  .corefacts li{margin-bottom:8px}
+  .corefacts li:last-child{margin-bottom:0}
+
+  /* ── 目录 ── */
+  nav.toc{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:16px 0;margin:0 0 40px}
+  nav.toc h2{font-size:12.5px;letter-spacing:.28em;color:var(--ink-3);margin:0 0 10px;font-weight:700}
+  nav.toc ol{margin:0;padding:0;list-style:none;columns:2;column-gap:28px;font-size:15px;line-height:1.9}
+  nav.toc a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid transparent}
+  nav.toc a:hover{color:var(--red);border-bottom-color:var(--red-2)}
+  nav.toc li::before{content:counter(list-item) "　";color:var(--red);font-size:13px}
+  @media(max-width:640px){nav.toc ol{columns:1}}
+
+  /* ── 正文 ── */
+  h2.sec{
+    font-size:clamp(21px,3.4vw,26px);line-height:1.5;margin:52px 0 6px;font-weight:700;
+    padding-top:14px;border-top:1px solid var(--rule)
+  }
+  h2.sec .num{display:block;font-size:12.5px;letter-spacing:.3em;color:var(--red);font-weight:700;margin-bottom:8px}
+  h3.sub{font-size:18px;margin:34px 0 4px;font-weight:700;color:var(--ink)}
+  p{margin:0 0 1.25em;text-align:justify}
+  p.first::first-letter{font-size:1em}
+  strong{font-weight:700}
+  em.q{font-style:normal;color:var(--ink-2)}
+
+  /* ── 数据看板 ── */
+  .dash{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin:30px 0 10px}
+  .dash div{background:#fff;padding:16px 14px;text-align:center}
+  .dash .n{font-size:clamp(20px,3.6vw,27px);font-weight:700;color:var(--red);line-height:1.25;font-family:Georgia,"Times New Roman",serif;letter-spacing:-.01em}
+  .dash .n small{font-size:14px;font-weight:400;color:var(--ink-2);letter-spacing:0}
+  .dash .t{font-size:12.5px;color:var(--ink-3);line-height:1.6;margin-top:6px}
+  @media(max-width:640px){.dash{grid-template-columns:repeat(2,1fr)}}
+
+  /* ── 图表 ── */
+  figure{margin:34px 0;padding:0}
+  figure.chart{background:#fff;border:1px solid var(--rule);padding:18px 16px 12px}
+  figure svg{display:block;width:100%;height:auto}
+  figcaption{font-size:12.5px;color:var(--ink-3);line-height:1.75;margin-top:10px;text-align:left}
+  figcaption b{color:var(--ink-2)}
+  .chart-title{font-size:15px;font-weight:700;margin:0 0 2px}
+  .chart-sub{font-size:12.5px;color:var(--ink-3);margin:0 0 12px}
+
+  /* 渠道条形 */
+  .bars{list-style:none;margin:0;padding:0;font-size:14px}
+  .bars li{display:grid;grid-template-columns:74px 1fr 96px;align-items:center;gap:10px;margin-bottom:9px}
+  .bars .lbl{color:var(--ink-2)}
+  .bars .track{background:var(--paper-2);height:16px;position:relative}
+  .bars .fill{background:var(--red);height:16px}
+  .bars .fill.alt{background:var(--blue)}
+  .bars .val{font-size:12.5px;color:var(--ink-3);text-align:right;font-family:Georgia,serif}
+
+  /* ── 时间线 ── */
+  ol.timeline{list-style:none;margin:26px 0;padding:0 0 0 22px;border-left:2px solid var(--rule)}
+  ol.timeline li{position:relative;margin-bottom:20px;padding-left:6px}
+  ol.timeline li::before{
+    content:"";position:absolute;left:-29px;top:11px;width:9px;height:9px;background:#fff;
+    border:2px solid var(--red);border-radius:50%
+  }
+  ol.timeline li.key::before{background:var(--red)}
+  ol.timeline .d{display:block;font-size:13px;letter-spacing:.1em;color:var(--red);font-weight:700;font-family:Georgia,serif}
+  ol.timeline p{margin:2px 0 0;font-size:16px}
+
+  /* ── 表格 ── */
+  .tablewrap{overflow-x:auto;margin:28px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.7;background:#fff;min-width:560px}
+  caption{caption-side:top;text-align:left;font-size:15px;font-weight:700;padding:0 0 10px}
+  th,td{border:1px solid var(--rule);padding:10px 12px;vertical-align:top;text-align:left}
+  thead th{background:var(--paper-2);font-size:13px;letter-spacing:.06em;color:var(--ink-2)}
+  td.no{color:var(--red);white-space:nowrap}
+  td.yes{color:var(--blue);white-space:nowrap}
+
+  /* ── 引述 ── */
+  blockquote{
+    margin:30px 0;padding:4px 0 4px 20px;border-left:3px solid var(--red-2);
+    font-size:18px;line-height:1.85;color:var(--ink-2)
+  }
+  blockquote p{margin:0 0 .5em;text-align:left}
+  blockquote cite{display:block;font-style:normal;font-size:13.5px;color:var(--ink-3);margin-top:6px}
+
+  /* ── 边栏 ── */
+  aside.box{border:1px solid var(--rule);background:#fff;padding:20px 22px;margin:32px 0}
+  aside.box h3{margin:0 0 10px;font-size:15px;letter-spacing:.06em}
+  aside.box h3 span{display:inline-block;background:var(--red);color:#fff;font-size:11.5px;letter-spacing:.2em;padding:3px 8px;margin-right:10px;vertical-align:2px}
+  aside.box p,aside.box li{font-size:15.5px;line-height:1.85}
+  aside.box p:last-child{margin-bottom:0}
+  aside.box ul,aside.box ol{padding-left:1.3em;margin:0}
+  aside.box li{margin-bottom:7px}
+
+  /* ── 框架卡片 ── */
+  .layers{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:28px 0}
+  .layer{border:1px solid var(--rule);border-top:3px solid var(--red);background:#fff;padding:16px 16px}
+  .layer h4{margin:0 0 6px;font-size:15.5px}
+  .layer h4 b{color:var(--red);font-family:Georgia,serif;margin-right:6px}
+  .layer p{font-size:14.5px;line-height:1.8;margin:0;color:var(--ink-2)}
+
+  /* ── 脚注/来源 ── */
+  .sources{border-top:2px solid var(--ink);margin-top:56px;padding-top:22px}
+  .sources h2{font-size:14px;letter-spacing:.24em;margin:0 0 14px}
+  .sources ol{font-size:14px;line-height:1.85;color:var(--ink-2);padding-left:1.5em;margin:0}
+  .sources li{margin-bottom:7px}
+  footer.colophon{font-size:12.5px;color:var(--ink-3);line-height:1.8;border-top:1px solid var(--rule);margin-top:30px;padding:18px 0 60px}
+  .note{font-size:14px;color:var(--ink-3);line-height:1.8}
+
+  @media print{
+    body{background:#fff;font-size:11pt}
+    .disclaimer-bar{background:none}
+    nav.toc{display:none}
+    h2.sec{page-break-after:avoid}
+    figure,table,aside.box{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<div class="masthead">
+  <div class="wrap">
+    <div class="logo"><span>财新传媒</span></div>
+    <div class="col">深度特稿评论 ／ 传播与法治</div>
+  </div>
+</div>
+
+<div class="disclaimer-bar">
+  <div class="wrap">体例说明：本文为按财新传媒深度特稿评论体例撰写的写作样稿，不是财新传媒出品的报道，与财新传媒并无关联。文中事实均据公开报道与公开声明整理，来源见文末列表；凡未获直接采访证实者，均以“据……转述”标明。</div>
+</div>
+
+<div class="wrap">
+
+<header class="article">
+  <div class="kicker">舆情观察 <em>｜ 商誉、表达与平台治理</em></div>
+  <h1>一只五毛钱的竹知了</h1>
+  <p class="subtitle">从171条投诉函到6万余条网络信息：华为如何在一场法理站得住的维权中，输掉了传播</p>
+  <div class="byline">
+    <span>文｜<b>本刊特约评论</b></span>
+    <span>发稿基准日｜<b>2026年8月18日</b></span>
+    <span>体例｜事实与评论分离</span>
+    <span>全文约1.05万字（含核查附录）</span>
+  </div>
+</header>
+
+<section class="lede">
+  <h2>导 读</h2>
+  <p>一只由竹筒、棉线和竹棒做成的传统玩具，摇动时发出连续的“哇哇”声。它在中国电商平台上的单价是0.58元。2026年7月，有网友发现这声音与华为发布会现场观众整齐的惊叹声高度相似，玩梗视频由此在数码圈层流传。</p>
+  <p>7月29日起，华为终端与鸿蒙智行法务以侵害名誉权、损害企业商誉为由，向抖音、快手、B站、小红书等平台批量提交投诉函。此后十天里，这只玩具的销量涨了六倍以上，相关网络信息累计超过6万条，六成以上带负面情绪，事件登上十个主流平台的热搜榜。</p>
+  <p>这不是一个“企业有没有权利维权”的问题——多位执业律师认为它有。这是一个更难的问题：当一家企业的法律权利在行使时，会穿过平台的批量审核机制、落到普通创作者身上，并被公众读成一次权力示范，法律正确与舆情正确之间的落差应当由谁承担、如何管理。本文尝试把这场风波拆成五个互不重合的层面，逐层求解。</p>
+</section>
+
+<section class="corefacts">
+  <h2>核心事实（截至发稿）</h2>
+  <ol>
+    <li>华为方面唯一的公开正式回应，是8月4日晚微博账号“鸿蒙智行发言人”发布的情况说明：全网监测到相关信息5.6万余条，实际对171条发起投诉，平台反馈下架144条，投诉占比约0.3%；投诉针对恶意剪辑、仿冒高管声音、AI丑化肖像、虚假归因、侮辱诽谤五类内容，并非针对竹知了玩具本身。</li>
+    <li>该说明同时否认了三项流传说法：从未向电商平台投诉竹知了商品，从未要求下架或停售，网传“全网下架”“禁止销售”“账号头像变灰”与事实不符。</li>
+    <li>有创作者称仅展示玩具玩法、未提及华为亦被下架。此类个案见于媒体转述与创作者自述，未获平台或投诉方逐条确认；法律界人士多归因于平台批量审核精度不足。截至发稿，公开渠道未见144条下架内容的清单、申诉复核结果与恢复数量。</li>
+    <li>余承东本人及华为公司层面，截至发稿未就此单独发声。</li>
+  </ol>
+</section>
+
+<nav class="toc">
+  <h2>目 录</h2>
+  <ol>
+    <li><a href="#s1">一只玩具的破圈路径</a></li>
+    <li><a href="#s2">7月29日：投诉函成为拐点</a></li>
+    <li><a href="#s3">法理层：可识别性与容忍义务</a></li>
+    <li><a href="#s4">传播层：史翠珊效应的中国版本</a></li>
+    <li><a href="#s5">治理层：“误伤”究竟发生在哪一环</a></li>
+    <li><a href="#s6">组织层：法务的KPI与缺位的公关</a></li>
+    <li><a href="#s7">结构层：为什么是华为</a></li>
+    <li><a href="#s8">另一种叙述：是否存在有组织的围猎</a></li>
+    <li><a href="#s9">分析框架：五层拆解与三条纪律</a></li>
+    <li><a href="#s10">评论：品牌自信的成本结构</a></li>
+    <li><a href="#s11">附录：事实核查备忘</a></li>
+  </ol>
+</nav>
+
+<h2 class="sec" id="s1"><span class="num">壹</span>一只玩具的破圈路径</h2>
+
+<p class="first">竹知了又叫竹蝉，是流传已久的中国竹制发声玩具，形似知了，由竹筒、棉线与竹棒组成，摇动或转动时发出连续的“哇哇”声，接近蝉鸣。它在电商平台上的售价通常只有几毛到几元。据媒体统计，风波期间某款售价0.58元的竹知了，周销量飙升超过六倍，累计售出49.5万件。</p>
+
+<p>把它推到聚光灯下的，是一段声音上的巧合。华为的新品发布会长期主打高感染力现场：华为终端BG董事长余承东宣布新功能、公布售价，或使用“遥遥领先”“一千万以内最好的SUV”这类标志性话术时，台下常出现整齐密集的“哇”声，网络上因而有“华为发布会，听取哇声一片”的说法。据媒体梳理，2026年7月11日，抖音某账号首次发布竹知了摇动声与发布会原声的对比视频。</p>
+
+<p>在此之前，土壤已经存在。据梅花数据的舆情复盘，自2026年4月起，数码圈层就批量出现剪辑余承东口音的恶搞内容，衍生出“皇帝喝水”“AI鱼头”“余音绕梁”“玄武口音”等带有人身丑化性质的梗。竹知了的出现，为这类内容提供了一个现成的、看上去无害的实物载体——它是传统玩具，是童年回忆，也是可以合法买卖的商品。创作者把玩具画面与余承东的金句拼接，配上“一千万以内最好的玩具”“摇摇领先”等文案。抖音等平台掀起“竹知了挑战赛”，单日新增同类短视频超过3000条。</p>
+
+<p>需要在此处就区分清楚的是，这批内容至少包含两种性质截然不同的东西：一类是温和玩梗与怀旧展示，另一类是AI换声、丑化肖像、侮辱谩骂。整场风波中的大部分争论，都源于讨论者各自只看见其中一类。</p>
+
+<div class="dash">
+  <div><div class="n">0.58<small> 元</small></div><div class="t">涉事玩具典型单价</div></div>
+  <div><div class="n">5.6<small> 万余条</small></div><div class="t">华为称监测到的相关信息</div></div>
+  <div><div class="n">171<small> ／ 144</small></div><div class="t">实际投诉条数／平台下架条数</div></div>
+  <div><div class="n">6<small> 倍以上</small></div><div class="t">风波期间玩具周销量涨幅</div></div>
+  <div><div class="n">62,841</div><div class="t">7月21日至8月6日14时相关网络信息（梅花数据）</div></div>
+  <div><div class="n">64.66<small> %</small></div><div class="t">上述信息中敏感（负面）占比</div></div>
+  <div><div class="n">10<small> 个平台</small></div><div class="t">登上热搜／热榜的平台数</div></div>
+  <div><div class="n">63<small> 个话题</small></div><div class="t">累计上榜话题数</div></div>
+</div>
+<p class="note">数据来源：鸿蒙智行发言人8月4日情况说明（前四项中的投诉与监测数据）、梅花数据舆情监测系统（截至8月6日14时）、媒体对电商销量的统计。梅花数据报告正文中“累计上榜话题”一处作63个、另一处作67个，本文取63个并保留此差异记录。</p>
+
+<h2 class="sec" id="s2"><span class="num">贰</span>7月29日：投诉函成为拐点</h2>
+
+<p>7月29日之前，这件事的传播量低到几乎不值得监测。据梅花数据，7月21日至28日，每日直接关联的信息量均在30条以下，内容集中在数码圈层与短视频爱好者的小范围里，视频渠道占比高达八成以上。</p>
+
+<p>7月29日起，华为终端、鸿蒙智行法务以侵害名誉权、损害企业商誉为由，向抖音、快手、B站、小红书等平台批量提交投诉函。据流出的平台通知，投诉理由统一指称相关内容采取“暗喻、映射、谐音、魔改音频等隐晦方式，戏谑、丑化、嘲讽委托方企业及企业家”，导致社会评价降低；证明材料一栏多填为“其他”。投诉范围此后延伸至微信公众号文章。</p>
+
+<p>7月30日起，平台集中下架相关短视频。同一天，传播曲线开始上扬。</p>
+
+<figure class="chart">
+  <p class="chart-title">图1｜“竹知了”事件网络信息量日度走势</p>
+  <p class="chart-sub">2026年7月21日—8月6日14时，单位：条</p>
+  <svg viewBox="0 0 900 340" role="img" aria-label="竹知了事件网络信息量日度走势折线图，7月29日投诉后开始上扬，8月5日达到峰值20234条">
+    <g stroke="#ebe7e1" stroke-width="1">
+      <line x1="56" y1="290" x2="880" y2="290"/>
+      <line x1="56" y1="230.9" x2="880" y2="230.9"/>
+      <line x1="56" y1="171.8" x2="880" y2="171.8"/>
+      <line x1="56" y1="112.7" x2="880" y2="112.7"/>
+      <line x1="56" y1="53.6" x2="880" y2="53.6"/>
+    </g>
+    <g font-size="11" fill="#6b6b6b" font-family="Georgia,serif" text-anchor="end">
+      <text x="48" y="294">0</text>
+      <text x="48" y="235">5,000</text>
+      <text x="48" y="176">10,000</text>
+      <text x="48" y="117">15,000</text>
+      <text x="48" y="58">20,000</text>
+    </g>
+
+    <path d="M56,289.8 L107.5,289.7 L159,289.8 L210.5,289.7 L262,289.7 L313.5,289.7 L365,289.8 L416.5,289.7 L468,282.7 L519.5,275.3 L571,269 L622.5,264.6 L674,256 L725.5,159.4 L777,92.6 L828.5,50.8 L880,217.8 L880,290 L56,290 Z" fill="#8f1d21" fill-opacity="0.08"/>
+    <path d="M56,289.8 L107.5,289.7 L159,289.8 L210.5,289.7 L262,289.7 L313.5,289.7 L365,289.8 L416.5,289.7 L468,282.7 L519.5,275.3 L571,269 L622.5,264.6 L674,256 L725.5,159.4 L777,92.6 L828.5,50.8 L880,217.8" fill="none" stroke="#8f1d21" stroke-width="2.2"/>
+
+    <g stroke="#8f1d21" stroke-width="1.2" stroke-dasharray="4 4">
+      <line x1="468" y1="30" x2="468" y2="290"/>
+      <line x1="777" y1="30" x2="777" y2="290"/>
+    </g>
+    <g font-size="11.5" fill="#8f1d21" font-family="inherit">
+      <text x="472" y="42">7月29日　法务批量投诉</text>
+      <text x="612" y="26">8月4日晚　鸿蒙智行回应</text>
+    </g>
+
+    <g fill="#fff" stroke="#8f1d21" stroke-width="1.6">
+      <circle cx="468" cy="282.7" r="3"/><circle cx="519.5" cy="275.3" r="3"/>
+      <circle cx="571" cy="269" r="3"/><circle cx="622.5" cy="264.6" r="3"/>
+      <circle cx="674" cy="256" r="3"/><circle cx="725.5" cy="159.4" r="3"/>
+    </g>
+    <g fill="#8f1d21">
+      <circle cx="777" cy="92.6" r="4"/><circle cx="828.5" cy="50.8" r="4"/><circle cx="880" cy="217.8" r="4"/>
+    </g>
+    <g font-size="11.5" fill="#1a1a1a" font-family="Georgia,serif" text-anchor="middle">
+      <text x="777" y="82">16,706</text>
+      <text x="828.5" y="40">20,234</text>
+      <text x="866" y="208">6,112</text>
+    </g>
+
+    <g font-size="11" fill="#6b6b6b" font-family="Georgia,serif" text-anchor="middle">
+      <text x="56" y="310">7/21</text><text x="159" y="310">7/23</text><text x="262" y="310">7/25</text>
+      <text x="365" y="310">7/27</text><text x="468" y="310">7/29</text><text x="571" y="310">7/31</text>
+      <text x="674" y="310">8/2</text><text x="777" y="310">8/4</text><text x="880" y="310">8/6</text>
+    </g>
+  </svg>
+  <figcaption><b>读图说明：</b>实心点为公开披露的日度数值——8月4日16,706条、8月5日20,234条（监测期峰值）、8月6日14时6,112条。空心点为依据梅花数据阶段性描述（7月28日前日均30条以下、8月3日“突破万条”、监测期合计62,841条）推算的示意值，仅用于呈现趋势，不应作为精确统计引用。8月6日为半日数据，回落幅度含统计口径因素。</figcaption>
+</figure>
+
+<p>曲线的形状本身就是一个论断：真正把这件事从圈层推向全网的，不是7月11日的第一条对比视频，而是7月29日的投诉函。这一点已成为多数复盘的共识。梅花数据把整条路径概括为“圈层酝酿—投诉触发—逆反爆发—回应冲高—持续发酵”。</p>
+
+<ol class="timeline">
+  <li><span class="d">2026年4月起</span><p>数码圈层批量出现剪辑余承东口音的恶搞内容，衍生“皇帝喝水”“AI鱼头”“余音绕梁”等丑化性质的梗。华为未见公开处置。</p></li>
+  <li><span class="d">7月11日</span><p>抖音某账号首发竹知了声音与发布会原声对比视频。此后玩梗视频零星出现，日均信息量低于30条。</p></li>
+  <li class="key"><span class="d">7月29日</span><p><b>拐点。</b>华为终端、鸿蒙智行法务向抖音、快手、B站、小红书等平台批量提交投诉函，理由为侵害名誉权、损害企业商誉。</p></li>
+  <li><span class="d">7月30日—8月2日</span><p>平台集中下架相关视频，投诉截图在网络曝光，“误伤”争议出现。8月2日，“华为投诉玩梗视频”登顶微博热搜第1名。</p></li>
+  <li><span class="d">8月3日</span><p>信息量突破万条。“竹知了销量暴涨”登上快手热榜，知乎热榜出现“如何看待‘竹知了’视频被投诉下架”。电商反向爆单，商家批量把商品标题改为“遥遥领先竹知了”。</p></li>
+  <li class="key"><span class="d">8月4日晚22时前后</span><p><b>唯一正式回应。</b>微博账号“鸿蒙智行发言人”发布情况说明：监测5.6万余条，投诉171条，下架144条，未向电商平台投诉商品。当日信息量16,706条。</p></li>
+  <li><span class="d">8月5日</span><p>监测期峰值20,234条。浙江宣传发表《“竹知了”事件的四点思考》，中国新闻网发表《“竹知了”让华为走下神坛？》；网友注册域名建站，把竹知了形象替换为余承东头像；尊界新车发布会直播评论区涌入相关内容，评论区被关闭。</p></li>
+  <li><span class="d">8月6日</span><p>热度回落至6,112条（截至14时）。“劝华为大度的人请先尊重法律”等话题仍在榜，讨论进入长尾期。</p></li>
+</ol>
+
+<h2 class="sec" id="s3"><span class="num">叁</span>法理层：可识别性与容忍义务</h2>
+
+<p>“视频里一个字都没提华为，凭什么算侵权？”这是投诉曝光后最普遍的质问。它在法律上其实有明确答案，只是与公众直觉相反。</p>
+
+<p>《民法典》第一千零二十四条规定，民事主体享有名誉权，任何组织或个人不得以侮辱、诽谤等方式侵害他人名誉权；该条同时保护自然人与法人，法人的名誉在商业语境中即商誉。第一千零二十三条则规定，对自然人声音的保护，参照适用肖像权保护的有关规定——这一条正对应“仿冒高管声音”。</p>
+
+<p>据潇湘晨报等媒体采访，娱乐法律师李振武指出，名誉权侵权从不以“直接点名”为前提，判断标准是可识别性：一般公众依据特定语境与特定元素组合，能否合理联想到特定主体。摇一只玩具，配上“一千万以内最好”的句式和发布会同款音效，指向已经足够明确。四川致高律所合伙人董杰持类似看法，并强调公众人物只需容忍合理善意的批评，AI伪造肖像、恶意剪辑不属于正常调侃范畴。</p>
+
+<p>但同一批受访律师内部并不一致。四川明炬律所律师邢连超提出，名誉侵权的成立需要证明社会评价发生实质性降低，单纯的趣味混剪难以举证损害后果；法务批量投诉容易造成公众对“一刀切管控”的感知——法律底线清晰，舆情尺度可以更柔和。</p>
+
+<p>把两种意见并置，得到的结论是有限而诚实的：这批内容中的一部分<b>可能</b>构成侵权，最终认定权在法院。而实际发生的并不是诉讼——是投诉。这正是本案法理讨论中最容易被跳过的一环。</p>
+
+<aside class="box">
+  <h3><span>关键区分</span>投诉不是诉讼</h3>
+  <p>批量投诉走的是平台的通知—删除机制，而非司法程序。它不需要法院认定侵权成立，不需要对方答辩，成本低、速度快、可规模化。平台为规避连带责任，在批量审核中倾向“宁可错杀”。</p>
+  <p>由此产生一个结构性事实：<b>能否有效使用这套机制，取决于是否拥有专业法务资源。</b>有评论者由此提出，这种权利行使方式在企业与普通创作者之间本就不对称——被下架的创作者若要主张自己不构成侵权，可用的救济只有平台申诉，而申诉的标准与结果都不公开。这一不对称，是公众“以大欺小”观感的制度来源，而不只是情绪想象。</p>
+</aside>
+
+<p>另一个被反复提出的反问，指向话术本身。《广告法》第九条禁止广告使用“国家级”“最高级”“最佳”等用语，第五十七条对违反者设定二十万元以上一百万元以下罚款。有评论者据此追问：“一千万以内最好的SUV，没有之一”这类绝对化表述本身是否站得住脚；若企业以高调的极限表达获取传播红利，在网友以同样句式反讽时启动维权，两者之间是否存在标准落差。这是评论意见，不是行政认定——截至发稿，未见主管部门就此类表述作出公开处理。但它准确指出了公众情绪的一个来源：<b>被解构的正是营销话术自己提供的素材。</b></p>
+
+<h2 class="sec" id="s4"><span class="num">肆</span>传播层：史翠珊效应的中国版本</h2>
+
+<p>2003年，芭芭拉·史翠珊起诉摄影师，要求删除拍到自家海景住宅的照片。诉讼之前，那张照片只有六次浏览；诉讼之后，浏览量突破百万。压制行为本身成为最有效的传播——这就是史翠珊效应。</p>
+
+<p>竹知了事件几乎逐帧复刻了这一机制，并叠加了三个中国短视频生态特有的放大器。</p>
+
+<h3 class="sub">放大器一：下架成了内容标签</h3>
+<p>7月30日起视频被集中清理后，大量博主索性把标题定为“据说这条视频会被下架”。删除的风险被转化为稀缺性叙事，成为新的流量钩子。据媒体统计，“据说会被下架”成为新视频的引流标题模板。</p>
+
+<h3 class="sub">放大器二：电商反向爆单，把情绪变成可购买的物品</h3>
+<p>“竹知了销量暴涨”在8月3日登上快手热榜。0.58元的商品把参与门槛降到近乎为零，商家批量在标题加上“遥遥领先”“同款”“玄武之声”等暗语借势营销；拼多多、淘宝、京东等平台一度关闭相关商品评论区。当一种情绪可以用五毛钱表达并留下痕迹，它的传播就不再依赖内容平台。</p>
+
+<h3 class="sub">放大器三：官方回应成为二次燃料</h3>
+<p>8月4日晚的情况说明，在事实层面确实澄清了“全网下架”“禁止销售”等明显谣言，也让部分理性网友转向理解企业立场，“劝华为大度的人请先尊重法律”随后登上微博热搜。但从数据看，回应后信息量不降反升：8月4日16,706条，8月5日20,234条。整个监测期内，敏感（负面）信息占比仍达64.66%。</p>
+
+<figure>
+  <p class="chart-title">图2｜各渠道信息量分布</p>
+  <p class="chart-sub">7月21日—8月6日14时，合计62,841条</p>
+  <ul class="bars">
+    <li><span class="lbl">视频</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="val">22,636｜36.0%</span></li>
+    <li><span class="lbl">客户端</span><span class="track"><span class="fill" style="width:94.5%"></span></span><span class="val">21,381｜34.0%</span></li>
+    <li><span class="lbl">微博</span><span class="track"><span class="fill alt" style="width:54.4%"></span></span><span class="val">12,322｜19.6%</span></li>
+    <li><span class="lbl">微信</span><span class="track"><span class="fill alt" style="width:18.0%"></span></span><span class="val">4,071｜6.5%</span></li>
+    <li><span class="lbl">网站</span><span class="track"><span class="fill alt" style="width:8.1%"></span></span><span class="val">1,825｜2.9%</span></li>
+    <li><span class="lbl">论坛</span><span class="track"><span class="fill alt" style="width:2.7%"></span></span><span class="val">601｜1.0%</span></li>
+    <li><span class="lbl">报刊</span><span class="track"><span class="fill alt" style="width:0.6%"></span></span><span class="val">5｜0.01%</span></li>
+  </ul>
+  <figcaption>数据来源：梅花数据舆情监测系统。渠道角色随阶段迁移：7月28日之前视频渠道占比逾八成，是玩梗内容的发源与创作引擎；客户端渠道7月29日仅16条，8月5日已达8,585条，并在8月4日之后超越视频渠道，标志事件从“大众玩梗”转入“媒体定性”阶段；微博贡献了35个上榜话题，为全部平台中最多，承担话题策源与放大功能。</figcaption>
+</figure>
+
+<p>渠道结构解释了为什么单纯的事实澄清不足以降温。当主导渠道从短视频切换到新闻客户端与权威评论时，讨论的议题已经从“这条视频该不该删”变成“大企业该如何面对公众调侃”“什么是真正的品牌自信”。在后一个议题上，澄清数据是无效的答案——因为公众争的不是数据。</p>
+
+<p>更棘手的是谣言与事实在此期间的缠绕。以下几项传播极广的说法与已公开披露的事实并不一致，而它们对品牌形象的杀伤，恰恰发生在回应之前的六天窗口期内。</p>
+
+<div class="tablewrap">
+<table>
+  <caption>表1｜主要流传说法与公开披露事实的对照</caption>
+  <thead>
+    <tr><th style="width:31%">流传说法</th><th style="width:14%">核查</th><th>依据与说明</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>华为要求全网下架竹知了实体玩具</td><td class="no">与披露事实不符</td><td>8月4日情况说明称从未向任何电商平台投诉该商品，也未要求下架或停售。风波期间该商品在电商平台持续在售且销量大涨。</td></tr>
+    <tr><td>相关账号被限流重置、头像变灰</td><td class="no">与披露事实不符</td><td>同上说明明确否认。未见平台侧公开处置记录支持该说法。</td></tr>
+    <tr><td>华为投诉了全网5.6万条视频</td><td class="no">与披露事实不符</td><td>5.6万余条是监测到的相关信息总量；披露的实际投诉数为171条，下架144条，占监测量约0.3%。</td></tr>
+    <tr><td>华为法务确实以“暗喻、映射、谐音、魔改音频”为由发起了批量投诉</td><td class="yes">有据可查</td><td>依据流出的平台通知截图，多家媒体一致转述该表述；投诉主体为华为终端、鸿蒙智行法务，起始于7月29日。</td></tr>
+    <tr><td>有仅展示玩具、未提华为的视频被下架</td><td class="no">部分个案，未逐条证实</td><td>见于创作者自述与媒体转述，未获平台或投诉方确认。法律界人士多归因于平台批量审核精度，而非投诉指向。公开渠道未见申诉复核与恢复情况。</td></tr>
+    <tr><td>被投诉内容中包含AI丑化肖像、仿冒高管声音等</td><td class="yes">投诉方主张，有旁证</td><td>8月4日说明列举五类侵权情形；数码圈层自4月起存在AI换声、丑化类内容的记录可作旁证。具体条目未公开。</td></tr>
+    <tr><td>余承东本人或华为公司层面已作正式回应</td><td class="no">截至发稿未见</td><td>唯一正式回应来自“鸿蒙智行发言人”微博账号。</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>值得注意的是，谣言的传播速度与回应的迟滞形成了因果关系。从7月29日投诉到8月4日晚回应，中间有六天。在舆情处置的经验里，这个窗口足以让一个未经核实的叙事在全网完成定型。此后的澄清，是在与一个已经成型的故事竞争，而不是在填补空白。</p>
+
+<h2 class="sec" id="s5"><span class="num">伍</span>治理层：“误伤”究竟发生在哪一环</h2>
+
+<p>整场争议中，最具体、也最少被认真对待的问题是：如果确实有仅展示玩具的视频被下架，责任在谁。</p>
+
+<p>法律界人士的主流解释是，这属于平台批量审核的精度问题，不能据此否定权利人投诉的合法性。这个解释在法律逻辑上成立，但它同时暴露出通知—删除机制的一个结构缺口：投诉方按关键词、音效特征、话题标签提交批量清单，平台在极短时间内处置，被处置方缺少事前告知与实质性抗辩机会。三方之中，只有被处置的创作者没有议价能力。</p>
+
+<p>在这条链条上，至少有四个环节的信息至今未公开：</p>
+
+<ol class="timeline" style="border-left-style:dotted">
+  <li><span class="d">其一</span><p>171条投诉的判定标准与内容类型分布。五类情形各占多少，是否存在仅因音效相似而被列入的条目。</p></li>
+  <li><span class="d">其二</span><p>144条下架内容的申诉与复核情况。有多少创作者提出申诉，多少获得恢复，平均处理时长为多少。</p></li>
+  <li><span class="d">其三</span><p>投诉函中“证明材料”一栏多填为“其他”的合规性。在平台规则下，何种证明强度足以支持批量下架请求。</p></li>
+  <li><span class="d">其四</span><p>平台批量审核的召回与误伤率。若确有超出投诉清单范围的处置，是平台自行扩大化审核的结果，还是清单本身的口径问题。</p></li>
+</ol>
+
+<p>这四个问题的答案不在任何一方的声明里，却是判断“过度维权”成立与否的唯一实证基础。在它们公开之前，任何一方对“误伤规模”的断言都属推测。这也是本文不采用“大量普通视频被误删”这一表述的原因——可核实的说法是：存在此类个案报告，规模不明。</p>
+
+<blockquote>
+  <p>企业体量越大，越要有接纳公众讨论、轻度调侃的胸怀；高调的市场宣传，理应承受大众的解构与调侃；流量红利伴随舆论风险，品牌需提前区分善意二创与恶意攻击；能接纳网络的嘈杂声音，才是企业真正的自信。</p>
+  <cite>——浙江宣传《“竹知了”事件的四点思考》要点，2026年8月5日。该文登上抖音、快手、百度等多个平台热榜，是本次事件中传播最广的权威媒体评论。</cite>
+</blockquote>
+
+<blockquote>
+  <p>不能用“大企业格局”绑架法律权利。恶意AI丑化、长期定向网暴属于持续性侵权，企业依法维权无需向舆论妥协。</p>
+  <cite>——荔枝新闻《那些劝华为要大度的，你们适不适合？》要点，2026年8月5日。此为支持维权一方的代表性论述。</cite>
+</blockquote>
+
+<h2 class="sec" id="s6"><span class="num">陆</span>组织层：法务的KPI与缺位的公关</h2>
+
+<p>从企业管理角度看，这场风波暴露的是决策链条问题，而非法律判断问题。</p>
+
+<p>时间线本身提供了线索。恶搞与丑化内容自4月起持续了三个多月，未见公开处置；到7月底突然批量投诉，跨四个平台同时推进。梅花数据的复盘认为，这种“先长期不管、后集中出手”的节奏，给公众造成“突然下手”的突兀感；若在早期就针对最恶劣的侵权内容精准处理，可能不会引发同等强度的逆反。</p>
+
+<p>知名企业互联网转型职业经理人王冠雄将本案定性为典型的“赢法理、输热搜”：华为长期拥有舆论正向滤镜，此次因法务粗放式批量投诉打破大众共情；企业危机管理需要区分法律风险与声誉风险，单纯依靠法务投诉无法解决网络情绪对立，公关的前置沟通更为重要。</p>
+
+<p>前魅族高管李楠给出的解释更直接，也更具争议：问题根源在于企业内部“人多预算高、正事少”，导致员工把“维护领导形象”异化为KPI与迎合上级。他以小米董事长雷军把印度发布会上带口音的“Are you OK”自嘲化为品牌资产的经验作对比，建议让余承东与脱口秀演员合作自嘲，把危机转为流量。这属于业内人士的判断，无内部证据支持，但它触到了一个可验证的组织事实：<b>在这次处置中，法务动作先于、且事实上替代了公关沟通。</b></p>
+
+<p>另一种反对意见同样值得记录。有自媒体认为，华为定位高端，其品牌调性未必适合“像雷军那样与网民打成一片”。自嘲不是普适解法——对以严肃、硬核、技术自主为核心叙事的品牌而言，参与玩梗可能进一步瓦解叙事本身。这使得华为的处置空间实际上比外界建议的更窄：既难以强硬压制，也难以轻松自嘲。</p>
+
+<aside class="box">
+  <h3><span>案例参照</span>三种处置路径的实际结果</h3>
+  <ul>
+    <li><b>自嘲转化。</b>小米将带口音的“Are you OK”接受并再利用，梗最终成为品牌资产的一部分。适用前提：被调侃的对象无人格贬损，企业叙事容许亲民感。</li>
+    <li><b>冷处理。</b>不回应、不投诉、不关注，等待梗自然衰减。适用前提：内容以善意娱乐为主，无持续性侮辱，且企业不存在需要即时澄清的事实性指控。</li>
+    <li><b>法律行动。</b>针对AI伪造、人格侮辱等明确越界内容取证维权。适用前提：目标精准、对象可指认、且同步做好沟通说明，否则易被读作“压制表达”。</li>
+  </ul>
+  <p class="note" style="margin-top:12px">本次事件的处置困境在于，三类内容同时存在，却采用了单一手段：对全部内容启用了第三条路径中最粗放的一种形式，而未先行区分。</p>
+</aside>
+
+<h2 class="sec" id="s7"><span class="num">柒</span>结构层：为什么是华为</h2>
+
+<p>同样的玩具声音，如果撞上的是另一家公司的发布会，风波未必有同等量级。要解释这场舆情的规模，必须回到华为在中国舆论场中的特殊位置。</p>
+
+<p>第一重原因是“神坛”与解构欲的张力。华为长期被置于民族企业、科技脊梁的正面叙事中。梅花数据的分析认为，高度正面的形象本身会激发公众的祛魅冲动——人们天然对高高在上的事物有调侃的欲望。竹知了梗的快速传播，本质上是用一种轻松的方式对宏大形象进行降维。中国新闻网在评论中把这层意思写得更直白：真正的品牌自信从来不是建立在“说不得、碰不得”的光环上，而是产品够硬、心胸够宽。</p>
+
+<p>第二重原因是权力不对等的普遍焦虑。据梅花数据分析，公众的逆反很大程度上并非针对具体的171条投诉，而是针对一个假设：如果大企业想让谁的视频下架就能下架，普通人的表达空间还剩多少。这种焦虑与当下社会对平台权力、企业权力的整体不安形成共振——它解释了为什么一个五毛钱玩具的话题能承载如此密集的情绪。</p>
+
+<p>第三重原因来自积累已久的具体不满。香港《星岛头条》引述内地媒体分析，部分网民近年对华为存在抵触情绪，来源包括：将产品购买与爱国情感强行绑定，对不使用其产品的消费者形成道德压力；宣传风格过度“饭圈化”，常把商业竞争上升为民族情绪与立场之争；部分产品定价与配置不成正比，以及对技术自主性宣传内容的疑虑。这些是长期存量，竹知了只是提供了一个安全的宣泄出口。</p>
+
+<p>台湾励志协会执行长赖荣伟则从社会心理角度给出更宏观的解释：越禁止，民众越想做；在经济下行与社会控制收紧的背景下，人们倾向借这类偏市场、安全性较高的边界话题，宣泄长期累积的不满。这一解释来自岛内评论者，本文照录其观点归属，不作事实性采信。</p>
+
+<p>把三重原因叠起来，可以得到一个对企业更有用的判断：<b>这次舆情的燃料不是投诉行为本身，而是长期存量情绪；投诉只是提供了点火装置。</b>因此，事后的公关技巧调整只能减少点火概率，无法清除燃料。</p>
+
+<h2 class="sec" id="s8"><span class="num">捌</span>另一种叙述：是否存在有组织的围猎</h2>
+
+<p>一份完整的分析不能只保留占多数的叙事。在这场风波中，存在一种与主流舆论方向相反的解释，且它并非全无事实支点。</p>
+
+<p>数码博主“电动实验室”提出，竹知了梗并非自然出圈，而是一条持续三个月的定向网暴链条的收尾载体，其中存在KOL矩阵的协同炒作；舆论刻意掩盖“AI丑化肖像”“侮辱性域名”等侵权事实，只放大“玩具被管控”的叙事。支持这一方向的可核实事实包括：自4月起确有针对余承东的AI换声与丑化内容持续存在；8月5日有网友注册域名建立“竹知了”站点，将玩具形象替换为余承东头像——以域名本身的语义看，其目的显然不止于玩梗。</p>
+
+<p>但这一叙述也有明确的证据边界。“有组织推手”“黑公关”属于动机指控，截至发稿未见平台数据、账号关联分析或司法认定予以支持。更重要的是，即使部分内容确属恶意，也无法解释7月29日之后传播量的指数级扩张——那一段增长的主要参与者是被投诉行为激怒的普通用户与追逐流量的商家，而非小圈层的定向创作者。</p>
+
+<p>因此，两种叙述可以同时部分为真，且指向不同的应对：针对恶意侵权内容，正确工具是精准取证与法律追责；针对全网级的情绪反噬，法律工具无效，唯一有效的是沟通。把两者混为一谈，正是这次处置失灵的核心。</p>
+
+<h2 class="sec" id="s9"><span class="num">玖</span>分析框架：五层拆解与三条纪律</h2>
+
+<p>回到方法论层面。此类“企业维权引发舆论反噬”的事件在近年反复出现，若逐次凭直觉判断，很容易陷入“该不该大度”的空转。较可操作的方式是把事件切成五个互不重合的层面，分别使用不同的证据与标准。</p>
+
+<div class="layers">
+  <div class="layer"><h4><b>1</b>事实层</h4><p>谁在什么时间做了什么。只采信一手声明、平台通知原件、可交叉验证的报道。本案中须严格区分：监测量5.6万余条、投诉171条、下架144条三个数字不可混用。</p></div>
+  <div class="layer"><h4><b>2</b>法理层</h4><p>权利是否存在、边界在哪。关键概念是可识别性、社会评价实质性降低、公众人物容忍义务。并须区分“投诉”与“诉讼”——本案自始未进入司法程序。</p></div>
+  <div class="layer"><h4><b>3</b>传播层</h4><p>信息如何扩散。看曲线拐点、渠道迁移、议题演化。判断标准不是对错，而是压制行为是否提供了新的传播动能（史翠珊效应、禁果效应）。</p></div>
+  <div class="layer"><h4><b>4</b>治理层</h4><p>机制在哪里失灵。通知—删除链条中的投诉方、平台、被处置方三方权责与救济通道。此层的核心产出是“哪些信息尚未公开”。</p></div>
+  <div class="layer"><h4><b>5</b>结构层</h4><p>情绪存量从何而来。品牌长期叙事、行业竞争格局、社会心理背景。此层解释量级，不解释起因。</p></div>
+</div>
+
+<p>五层之上，还需要三条写作与判断纪律，它们决定分析的可靠性：</p>
+
+<p><b>其一，不用“大量”替代计数。</b>“大量普通视频被误删”是本次讨论中最有杀伤力也最缺证据的表述。可核实的版本是：存在个案报告，规模不明，投诉方披露的下架数为144条。凡涉及规模的判断，须落到数字或明确标注未知。</p>
+
+<p><b>其二，把法律结论留给法院，把公关结论留给数据。</b>律师意见只能支持“可能构成侵权”，不能支持“已经侵权”；同样，“公关失败”不应停留在观感层面，而应有可查的指标——本案中，回应后信息量由16,706条升至20,234条、监测期负面占比64.66%，这才是判断依据。</p>
+
+<p><b>其三，为对立叙述保留位置，并标注其证据强度。</b>“有组织围猎说”与“过度维权说”都应进入分析，但前者目前只有间接旁证，后者的关键环节（申诉与恢复数据）同样缺失。诚实的写法是把缺口写出来，而不是用倾向填补。</p>
+
+<h2 class="sec" id="s10"><span class="num">拾</span>评论：品牌自信的成本结构</h2>
+
+<p>这场风波里最容易被误读的一句评论，是“企业要大度”。它听起来像道德劝诫，实际上是一个成本判断。</p>
+
+<p>企业面对网络调侃时，可选项从来不是“维权”与“忍让”的二元。它是一张按内容性质分层的处置表。真正的问题在于，本次处置没有分层——171条投诉在公众眼里被简化成对一整类内容的封杀，是因为出手时未在公共层面说明标准，而事后再解释标准，已无人听。</p>
+
+<div class="tablewrap">
+<table>
+  <caption>表2｜按内容性质分层的处置建议（基于本案教训整理）</caption>
+  <thead>
+    <tr><th style="width:22%">内容性质</th><th style="width:26%">典型形态</th><th style="width:24%">建议手段</th><th>关键要求</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>善意玩梗、怀旧展示</td><td>仅展示玩具、无品牌指向、无贬损文案</td><td>不处置</td><td>纳入白名单，明确排除在任何投诉清单之外，避免关键词误捞</td></tr>
+    <tr><td>调侃式二创</td><td>音效拼接、话术模仿、无人格攻击</td><td>冷处理，或视品牌调性顺势沟通</td><td>处置前评估传播动能：压制成本高于内容伤害时，不动手</td></tr>
+    <tr><td>贬损性暗喻、规模化嘲讽</td><td>持续、成矩阵的戏谑丑化</td><td>先沟通与警示，再投诉</td><td>给出改正窗口；同步公开判定标准，避免被读作无差别封杀</td></tr>
+    <tr><td>明确侵权</td><td>AI伪造肖像、仿冒声音、侮辱诽谤、虚假归因</td><td>取证并依法追责，必要时诉讼</td><td>逐条留痕、公开可核查的处置说明，把个案办成标准</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>这张表的价值不在其中任何一行，而在“分层”这个动作本身。华为在法律上拥有的权利，与它在传播上需要的信任，来自两套不同的账。前者由法条与证据支撑，后者由公众对其行为一致性的观感支撑。7月29日之后发生的事说明，用第一套账去支付第二套账的欠款，只会同时透支两者。</p>
+
+<p>更长远的一笔账，与这次风波的量级无关。梅花数据的预测判断是审慎的：短期内玩梗延续、亲民度受损；中期可能推动维权精细化与公关前置化；长期影响有限可控，因为核心客户的决策依据是产品与服务，且公众记忆随热点迭代而淡化。这个判断大致可信。但它同时意味着，如果影响终将淡化，改进的动力也会随之淡化——这才是此类事件反复发生的真正原因。</p>
+
+<p>竹知了这只玩具起于何时已难考证。可以确定的是，2026年8月之后，它多了一层与竹子和棉线无关的含义。这层含义不是网友赋予的，也不是投诉函赋予的，而是二者相遇时自动生成的。对任何一家把高调话术当作传播资产的公司来说，这是一份需要提前入账的负债：<b>你说得越绝对，别人反讽你时可用的素材就越现成；而当你动用力量去删除那些素材，你就亲手为它们做了一次全网推广。</b></p>
+
+<h2 class="sec" id="s11"><span class="num">拾壹</span>附录：事实核查备忘</h2>
+
+<p class="note">核查基准日：2026年8月18日。体例要求：事实与评论分离，未证实信息不进入判断句。发稿前未获得华为终端、鸿蒙智行、余承东本人、涉事平台、被投诉创作者的直接采访。凡属转述，正文已标明来源层级。</p>
+
+<h3 class="sub">一、已交叉核验、可写入判断句的事实</h3>
+<div class="tablewrap">
+<table>
+  <thead><tr><th style="width:54%">事实</th><th>来源层级与备注</th></tr></thead>
+  <tbody>
+    <tr><td>竹知了为传统竹制发声玩具，摇动发出连续“哇”声，电商单价通常几毛至几元</td><td>多家媒体一致描述；0.58元及累计49.5万件销量见于媒体统计</td></tr>
+    <tr><td>2026年7月11日，抖音账号首发竹知了声音与华为发布会原声对比视频</td><td>媒体复盘转述；首发账号名称未公开</td></tr>
+    <tr><td>7月29日起，华为终端、鸿蒙智行法务向抖音、快手、B站、小红书等平台批量提交投诉函</td><td>据流出的平台通知截图与多家媒体一致转述</td></tr>
+    <tr><td>投诉理由表述为“暗喻、映射、谐音、魔改音频等隐晦方式，戏谑、丑化、嘲讽委托方企业及企业家”，证明材料多填为“其他”</td><td>同上；原始投诉函全文未公开</td></tr>
+    <tr><td>8月4日晚，“鸿蒙智行发言人”微博发布情况说明，披露监测5.6万余条、投诉171条、下架144条，否认向电商平台投诉商品</td><td>官方账号一手声明</td></tr>
+    <tr><td>7月21日至8月6日14时相关信息62,841条，负面占比64.66%；8月4日16,706条、8月5日20,234条、8月6日6,112条；上榜10个平台、63个话题</td><td>梅花数据舆情监测系统报告；商业监测数据，非官方统计</td></tr>
+    <tr><td>渠道分布：视频22,636条、客户端21,381条、微博12,322条、微信4,071条、网站1,825条、论坛601条、报刊5条</td><td>同上</td></tr>
+    <tr><td>8月5日浙江宣传发表《“竹知了”事件的四点思考》，中国新闻网发表《“竹知了”让华为走下神坛？》</td><td>可核验的公开发表评论</td></tr>
+    <tr><td>拼多多、淘宝、京东等平台关闭相关商品评论区；商家批量改名蹭热度</td><td>媒体报道与用户可见现象</td></tr>
+    <tr><td>《民法典》第1024条保护自然人与法人名誉权；第1023条规定声音保护参照肖像权；《广告法》第9条禁止绝对化用语，第57条设定20万至100万元罚款</td><td>已对法律原文</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h3 class="sub">二、不得写成既成事实的信息</h3>
+<div class="tablewrap">
+<table>
+  <thead><tr><th style="width:38%">不可采信为事实的表述</th><th>理由</th></tr></thead>
+  <tbody>
+    <tr><td>“华为要求全网下架竹知了玩具”“禁止销售”“账号头像变灰”</td><td>8月4日情况说明明确否认，且与商品持续在售、销量大涨的事实不符</td></tr>
+    <tr><td>“大量普通视频被误删”</td><td>存在个案自述与媒体转述，规模无公开数据支持。可写的版本是“存在个案报告，规模不明”</td></tr>
+    <tr><td>“相关视频已被法院认定侵权”</td><td>本案自始未进入司法程序。律师意见仅支持“可能构成侵权”</td></tr>
+    <tr><td>“事件系境外势力或黑公关有组织操作”</td><td>属动机指控。除“4月起存在AI丑化内容”“8月5日出现侮辱性域名站点”等旁证外，无平台数据或司法认定支持</td></tr>
+    <tr><td>“华为公关部门已承认失误”“已调整维权策略”</td><td>未见任何公开表态。维权精细化、公关前置化属第三方预测</td></tr>
+    <tr><td>“余承东已就此回应”</td><td>截至发稿未见其本人或华为公司层面单独发声</td></tr>
+    <tr><td>171条投诉的具体内容清单、144条下架内容的申诉与恢复结果</td><td>均未公开。任何据此对“投诉是否过度”作出的量化断言，均属推测</td></tr>
+    <tr><td>“投诉行为在法律上必然违规”或“必然正当”</td><td>受访律师意见分歧明确记录于正文，不得单取一方作结论</td></tr>
+  </tbody>
+</table>
+</div>
+
+<div class="sources">
+  <h2>资料来源</h2>
+  <ol>
+    <li>微博账号“鸿蒙智行发言人”，《关于“竹知了”相关情况的说明》，2026年8月4日。</li>
+    <li>梅花数据（mohodata），《“华为竹知了事件”舆情发酵逻辑复盘分析》，2026年8月11日；数据截至8月6日14时。</li>
+    <li>中文维基百科“华为竹知了事件”条目及其引注的《新华日报》《河南商报》、中新社、《星岛头条》、香港经济日报、联合早报等报道，检索于2026年8月18日。</li>
+    <li>浙江宣传，《“竹知了”事件的四点思考》，2026年8月5日。</li>
+    <li>中国新闻网，《“竹知了”让华为走下神坛？》，2026年8月5日。</li>
+    <li>荔枝新闻，《那些劝华为要大度的，你们适不适合？》，2026年8月5日。</li>
+    <li>21世纪经济报道，《华为投诉竹知了引热议：网络玩梗到底算不算侵权？》，2026年8月3日。</li>
+    <li>中华网转载潇湘晨报对娱乐法律师李振武的采访，2026年8月3日；四川致高律所董杰、四川明炬律所邢连超相关律师解读，2026年8月4日。</li>
+    <li>腾讯新闻，《“竹知了”梗全网爆火！华为赢了投诉却输了舆论人心》，2026年8月3日。</li>
+    <li>“反做空一线”，《5.6万条“竹知了”玩梗，华为投诉下架144条，是维权还是过度？》，2026年8月17日。</li>
+    <li>数码博主“电动实验室”，《一只竹知了，5.6万条跟帖：一场针对华为的舆论围猎？》，2026年8月5日。</li>
+    <li>王冠雄，《当华为亲历“竹知了”人民战争》，2026年8月3日。</li>
+    <li>《中华人民共和国民法典》第1023条、第1024条；《中华人民共和国广告法》第9条、第57条。</li>
+  </ol>
+</div>
+
+<footer class="colophon">
+  <p>本文为按财新传媒深度特稿评论体例撰写的写作样稿，非财新传媒出品，与财新传媒无关。文中数据均标注来源；商业监测数据（梅花数据）与官方披露数据（鸿蒙智行发言人声明）口径不同，不可直接相加或互相替代。图1中除已标注的三个披露值外，其余日度数值为依据阶段性文字描述的示意推算，不得作为精确统计引用。</p>
+  <p>评论部分为作者观点，与事实部分严格分离。涉及各方的观点均标注归属，本文不对其真实动机作判断。</p>
+</footer>
+
+</div>
+</body>
+</html>
